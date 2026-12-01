@@ -11,37 +11,37 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-01 01:24"
+   "visto": "2026-12-01 01:38"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-01 01:24"
+   "visto": "2026-12-01 01:38"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 13389.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-01 01:24"
+   "visto": "2026-12-01 01:38"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-01 01:24"
+   "visto": "2026-12-01 01:38"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-01 01:24"
+   "visto": "2026-12-01 01:38"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-01 01:24"
+   "visto": "2026-12-01 01:38"
   }
  },
  "cupones_cosechados": {
@@ -226,7 +226,6 @@
   }
  },
  "diag_amazon": [
-  "11-30 11:29 busqueda ok; ficha B0G76569Q9 ok; ficha B0G75WQKTT ok; ficha B0G76PM4FZ ok",
   "11-30 11:42 busqueda ok",
   "11-30 11:56 busqueda ok",
   "11-30 12:10 busqueda ok",
@@ -285,7 +284,8 @@
   "12-01 00:42 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok",
   "12-01 00:57 busqueda 503 de 1669 bytes, reintento ok",
   "12-01 01:10 busqueda ok",
-  "12-01 01:24 busqueda ok"
+  "12-01 01:24 busqueda ok",
+  "12-01 01:38 busqueda 503 de 1669 bytes, reintento ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -642,7 +642,7 @@
  "promos_bancos": {
   "tiendas": {
    "Amazon": {
-    "error": "",
+    "error": "https://www.amazon.com.mx/msi?ref_=footer_pay_ins respondio 200 de 4138 bytes",
     "filas": [
      {
       "banco": "tarjetas participantes",
@@ -707,7 +707,7 @@
       "vigente": null
      }
     ],
-    "leido": "2026-11-30 19:27"
+    "leido": "2026-12-01 01:38"
    },
    "BBVA": {
     "error": "",
@@ -1513,7 +1513,7 @@
       "vigente": false
      }
     ],
-    "leido": "2026-11-30 19:27"
+    "leido": "2026-12-01 01:38"
    },
    "Liverpool": {
     "error": "",
@@ -1544,10 +1544,10 @@
       "url": "https://gcp-na-assets.contentstack.com/v3/assets/blt339516d00dd80f86/blta4765f6ba3311524/6b0703ecca3d8d7cfdd979e5/rest_paypal_271126.pdf?branch=pro",
       "valor": null,
       "vigencia": "Del 27 al 30 de noviembre de 2026",
-      "vigente": true
+      "vigente": false
      }
     ],
-    "leido": "2026-11-30 19:27"
+    "leido": "2026-12-01 01:38"
    },
    "Samsung": {
     "error": "",
