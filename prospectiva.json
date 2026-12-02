@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T08:58:21-06:00",
+ "generado": "2026-12-02T05:05:15-06:00",
  "metodo": "Precios con garantia en Mexico que se pueden pagar sin canje y sin bancos ajenos (lecturas del vigia y historia/). El piso esperado repite lo que hizo el modelo anterior (o la misma consola el anio pasado) en las mismas fechas, a la escala del precio de hoy; los topes salen de ese piso y del minimo de los ultimos 120 dias.",
  "variantes": {
   "fold8|normal": {
@@ -10,12 +10,12 @@
      "base": "el Fold7 (el de 1 TB) llegó a $21,608 en Samsung el 10 dic 2025, 43 % debajo de su nivel de diciembre",
      "desfase": 364,
      "dias_antes": 28,
-     "dias_futuro": 51,
+     "dias_futuro": 50,
      "fecha": "2026-12-09",
      "fecha_analogo": "2025-12-10",
      "minimos": {
       "30": 19586,
-      "7": 29265,
+      "7": 19586,
       "horizonte": 19586
      },
      "nivel": 32990,
@@ -27,8 +27,8 @@
     {
      "base": "el Fold6 llegó a $25,199 en Mercado Libre el 7 dic 2024, 28 % debajo de su nivel de diciembre",
      "desfase": 728,
-     "dias_antes": 27,
-     "dias_futuro": 60,
+     "dias_antes": 28,
+     "dias_futuro": 59,
      "fecha": "2026-12-05",
      "fecha_analogo": "2024-12-07",
      "minimos": {
@@ -138,12 +138,12 @@
      "base": "el Fold7 (el de 1 TB) llegó a $21,608 en Samsung el 10 dic 2025, 43 % debajo de su nivel de diciembre",
      "desfase": 364,
      "dias_antes": 28,
-     "dias_futuro": 51,
+     "dias_futuro": 50,
      "fecha": "2026-12-09",
      "fecha_analogo": "2025-12-10",
      "minimos": {
       "30": 23261,
-      "7": 34757,
+      "7": 23261,
       "horizonte": 23261
      },
      "nivel": 39181,
@@ -155,8 +155,8 @@
     {
      "base": "el Fold6 llegó a $25,199 en Mercado Libre el 7 dic 2024, 28 % debajo de su nivel de diciembre",
      "desfase": 728,
-     "dias_antes": 27,
-     "dias_futuro": 60,
+     "dias_antes": 28,
+     "dias_futuro": 59,
      "fecha": "2026-12-05",
      "fecha_analogo": "2024-12-07",
      "minimos": {
@@ -272,12 +272,12 @@
      "base": "el Fold7 (el de 1 TB) llegó a $21,608 en Samsung el 10 dic 2025, 43 % debajo de su nivel de diciembre",
      "desfase": 364,
      "dias_antes": 28,
-     "dias_futuro": 51,
+     "dias_futuro": 50,
      "fecha": "2026-12-09",
      "fecha_analogo": "2025-12-10",
      "minimos": {
       "30": 19586,
-      "7": 29265,
+      "7": 19586,
       "horizonte": 19586
      },
      "nivel": 32990,
@@ -289,8 +289,8 @@
     {
      "base": "el Fold6 llegó a $25,199 en Mercado Libre el 7 dic 2024, 28 % debajo de su nivel de diciembre",
      "desfase": 728,
-     "dias_antes": 27,
-     "dias_futuro": 60,
+     "dias_antes": 28,
+     "dias_futuro": 59,
      "fecha": "2026-12-05",
      "fecha_analogo": "2024-12-07",
      "minimos": {
@@ -313,7 +313,7 @@
        "dias": 7,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 7 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2026-12-08",
+       "hasta_fecha": "2026-12-09",
        "veces": 0
       },
       {
@@ -321,12 +321,12 @@
        "dias": 30,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 30 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 0
       },
       {
        "de": 2,
-       "dias": 61,
+       "dias": 60,
        "frase": "en ninguno de los 2 años parecidos bajó más de aquí al 31 ene 2027",
        "hasta": null,
        "hasta_fecha": "2027-01-31",
@@ -341,22 +341,22 @@
       {
        "de": 2,
        "dias": 7,
-       "frase": "en ninguno de los 2 años parecidos bajó más en los 7 días siguientes",
-       "hasta": null,
-       "hasta_fecha": "2026-12-08",
-       "veces": 0
+       "frase": "en 1 de 2 años parecidos bajó más en los 7 días siguientes, hasta el equivalente de $19,586",
+       "hasta": 19586,
+       "hasta_fecha": "2026-12-09",
+       "veces": 1
       },
       {
        "de": 2,
        "dias": 30,
        "frase": "en 1 de 2 años parecidos bajó más en los 30 días siguientes, hasta el equivalente de $19,586",
        "hasta": 19586,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 1
       },
       {
        "de": 2,
-       "dias": 61,
+       "dias": 60,
        "frase": "en 1 de 2 años parecidos bajó más de aquí al 31 ene 2027, hasta el equivalente de $19,586",
        "hasta": 19586,
        "hasta_fecha": "2027-01-31",
@@ -371,22 +371,22 @@
       {
        "de": 2,
        "dias": 7,
-       "frase": "en 1 de 2 años parecidos bajó más en los 7 días siguientes, hasta el equivalente de $24,818",
-       "hasta": 24818,
-       "hasta_fecha": "2026-12-08",
-       "veces": 1
+       "frase": "en 2 de 2 años parecidos bajó más en los 7 días siguientes, hasta el equivalente de $19,586",
+       "hasta": 19586,
+       "hasta_fecha": "2026-12-09",
+       "veces": 2
       },
       {
        "de": 2,
        "dias": 30,
        "frase": "en 2 de 2 años parecidos bajó más en los 30 días siguientes, hasta el equivalente de $19,586",
        "hasta": 19586,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 2
       },
       {
        "de": 2,
-       "dias": 61,
+       "dias": 60,
        "frase": "en 2 de 2 años parecidos bajó más de aquí al 31 ene 2027, hasta el equivalente de $19,586",
        "hasta": 19586,
        "hasta_fecha": "2027-01-31",
@@ -440,7 +440,7 @@
     }
    },
    "nivel": {
-    "n": 26,
+    "n": 25,
     "precio": 34480
    },
    "nombre": "Fold8 512 GB",
@@ -532,12 +532,12 @@
      "base": "el Fold7 (el de 1 TB) llegó a $21,608 en Samsung el 10 dic 2025, 43 % debajo de su nivel de diciembre",
      "desfase": 364,
      "dias_antes": 28,
-     "dias_futuro": 51,
+     "dias_futuro": 50,
      "fecha": "2026-12-09",
      "fecha_analogo": "2025-12-10",
      "minimos": {
       "30": 19538,
-      "7": 29192,
+      "7": 19538,
       "horizonte": 19538
      },
      "nivel": 32990,
@@ -549,8 +549,8 @@
     {
      "base": "el Fold6 llegó a $25,199 en Mercado Libre el 7 dic 2024, 28 % debajo de su nivel de diciembre",
      "desfase": 728,
-     "dias_antes": 27,
-     "dias_futuro": 60,
+     "dias_antes": 28,
+     "dias_futuro": 59,
      "fecha": "2026-12-05",
      "fecha_analogo": "2024-12-07",
      "minimos": {
@@ -669,12 +669,12 @@
      "base": "el Fold7 (el de 1 TB) llegó a $21,608 en Samsung el 10 dic 2025, 43 % debajo de su nivel de diciembre",
      "desfase": 364,
      "dias_antes": 28,
-     "dias_futuro": 51,
+     "dias_futuro": 50,
      "fecha": "2026-12-09",
      "fecha_analogo": "2025-12-10",
      "minimos": {
       "30": 23190,
-      "7": 34649,
+      "7": 23190,
       "horizonte": 23190
      },
      "nivel": 39156,
@@ -686,8 +686,8 @@
     {
      "base": "el Fold6 llegó a $25,199 en Mercado Libre el 7 dic 2024, 28 % debajo de su nivel de diciembre",
      "desfase": 728,
-     "dias_antes": 27,
-     "dias_futuro": 60,
+     "dias_antes": 28,
+     "dias_futuro": 59,
      "fecha": "2026-12-05",
      "fecha_analogo": "2024-12-07",
      "minimos": {
@@ -834,12 +834,12 @@
      "base": "el Fold7 (el de 1 TB) llegó a $21,608 en Samsung el 10 dic 2025, 43 % debajo de su nivel de diciembre",
      "desfase": 364,
      "dias_antes": 28,
-     "dias_futuro": 51,
+     "dias_futuro": 50,
      "fecha": "2026-12-09",
      "fecha_analogo": "2025-12-10",
      "minimos": {
       "30": 19538,
-      "7": 29192,
+      "7": 19538,
       "horizonte": 19538
      },
      "nivel": 32990,
@@ -851,8 +851,8 @@
     {
      "base": "el Fold6 llegó a $25,199 en Mercado Libre el 7 dic 2024, 28 % debajo de su nivel de diciembre",
      "desfase": 728,
-     "dias_antes": 27,
-     "dias_futuro": 60,
+     "dias_antes": 28,
+     "dias_futuro": 59,
      "fecha": "2026-12-05",
      "fecha_analogo": "2024-12-07",
      "minimos": {
@@ -873,22 +873,22 @@
       {
        "de": 2,
        "dias": 7,
-       "frase": "en ninguno de los 2 años parecidos bajó más en los 7 días siguientes",
-       "hasta": null,
-       "hasta_fecha": "2026-12-08",
-       "veces": 0
+       "frase": "en 1 de 2 años parecidos bajó más en los 7 días siguientes, hasta el equivalente de $19,538",
+       "hasta": 19538,
+       "hasta_fecha": "2026-12-09",
+       "veces": 1
       },
       {
        "de": 2,
        "dias": 30,
        "frase": "en 1 de 2 años parecidos bajó más en los 30 días siguientes, hasta el equivalente de $19,538",
        "hasta": 19538,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 1
       },
       {
        "de": 2,
-       "dias": 61,
+       "dias": 60,
        "frase": "en 1 de 2 años parecidos bajó más de aquí al 31 ene 2027, hasta el equivalente de $19,538",
        "hasta": 19538,
        "hasta_fecha": "2027-01-31",
@@ -903,22 +903,22 @@
       {
        "de": 2,
        "dias": 7,
-       "frase": "en ninguno de los 2 años parecidos bajó más en los 7 días siguientes",
-       "hasta": null,
-       "hasta_fecha": "2026-12-08",
-       "veces": 0
+       "frase": "en 1 de 2 años parecidos bajó más en los 7 días siguientes, hasta el equivalente de $19,538",
+       "hasta": 19538,
+       "hasta_fecha": "2026-12-09",
+       "veces": 1
       },
       {
        "de": 2,
        "dias": 30,
        "frase": "en 1 de 2 años parecidos bajó más en los 30 días siguientes, hasta el equivalente de $19,538",
        "hasta": 19538,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 1
       },
       {
        "de": 2,
-       "dias": 61,
+       "dias": 60,
        "frase": "en 1 de 2 años parecidos bajó más de aquí al 31 ene 2027, hasta el equivalente de $19,538",
        "hasta": 19538,
        "hasta_fecha": "2027-01-31",
@@ -933,22 +933,22 @@
       {
        "de": 2,
        "dias": 7,
-       "frase": "en 1 de 2 años parecidos bajó más en los 7 días siguientes, hasta el equivalente de $24,756",
-       "hasta": 24756,
-       "hasta_fecha": "2026-12-08",
-       "veces": 1
+       "frase": "en 2 de 2 años parecidos bajó más en los 7 días siguientes, hasta el equivalente de $19,538",
+       "hasta": 19538,
+       "hasta_fecha": "2026-12-09",
+       "veces": 2
       },
       {
        "de": 2,
        "dias": 30,
        "frase": "en 2 de 2 años parecidos bajó más en los 30 días siguientes, hasta el equivalente de $19,538",
        "hasta": 19538,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 2
       },
       {
        "de": 2,
-       "dias": 61,
+       "dias": 60,
        "frase": "en 2 de 2 años parecidos bajó más de aquí al 31 ene 2027, hasta el equivalente de $19,538",
        "hasta": 19538,
        "hasta_fecha": "2027-01-31",
@@ -1002,7 +1002,7 @@
     }
    },
    "nivel": {
-    "n": 27,
+    "n": 26,
     "precio": 34395
    },
    "nombre": "Fold8 Ultra 512 GB",
@@ -1100,28 +1100,28 @@
    "analogo": "misma_consola",
    "analogos": [
     {
-     "base": "la misma consola llegó a $6,675 en Walmart el 3 dic 2025, 9 % debajo de su nivel de diciembre",
+     "base": "la misma consola llegó a $7,299 en Cyberpuerta el 11 ene 2026, 1 % debajo de su nivel de diciembre",
      "desfase": 364,
      "dias_antes": 30,
-     "dias_futuro": 61,
-     "fecha": "2026-12-02",
-     "fecha_analogo": "2025-12-03",
+     "dias_futuro": 60,
+     "fecha": "2027-01-10",
+     "fecha_analogo": "2026-01-11",
      "minimos": {
-      "30": 11230,
-      "7": 11230,
-      "horizonte": 11230
+      "30": 12359,
+      "7": 12401,
+      "horizonte": 12280
      },
      "nivel": 7370,
      "nombre": "PS5 Digital un año antes",
-     "piso": 11230,
-     "rastro": "historia/foro_ps5.csv:1112722",
+     "piso": 12280,
+     "rastro": "historia/foro_ps5.csv:1125749",
      "usado": true
     },
     {
      "desfase": 728,
      "dias_antes": 12,
      "dias_futuro": 39,
-     "motivo": "solo 12 de los 30 dias que terminan el 2024-12-03 tienen dato (hacen falta 15)",
+     "motivo": "solo 12 de los 30 dias que terminan el 2024-12-04 tienen dato (hacen falta 15)",
      "nombre": "PS5 Digital dos años antes",
      "usado": false
     }
@@ -1134,7 +1134,7 @@
        "dias": 7,
        "frase": "el año parecido no bajó más en los 7 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2026-12-08",
+       "hasta_fecha": "2026-12-09",
        "veces": 0
       },
       {
@@ -1142,12 +1142,12 @@
        "dias": 30,
        "frase": "el año parecido no bajó más en los 30 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 0
       },
       {
        "de": 1,
-       "dias": 61,
+       "dias": 60,
        "frase": "el año parecido no bajó más de aquí al 31 ene 2027",
        "hasta": null,
        "hasta_fecha": "2027-01-31",
@@ -1164,7 +1164,7 @@
        "dias": 7,
        "frase": "el año parecido no bajó más en los 7 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2026-12-08",
+       "hasta_fecha": "2026-12-09",
        "veces": 0
       },
       {
@@ -1172,12 +1172,12 @@
        "dias": 30,
        "frase": "el año parecido no bajó más en los 30 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 0
       },
       {
        "de": 1,
-       "dias": 61,
+       "dias": 60,
        "frase": "el año parecido no bajó más de aquí al 31 ene 2027",
        "hasta": null,
        "hasta_fecha": "2027-01-31",
@@ -1194,7 +1194,7 @@
        "dias": 7,
        "frase": "el año parecido no bajó más en los 7 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2026-12-08",
+       "hasta_fecha": "2026-12-09",
        "veces": 0
       },
       {
@@ -1202,12 +1202,12 @@
        "dias": 30,
        "frase": "el año parecido no bajó más en los 30 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 0
       },
       {
        "de": 1,
-       "dias": 61,
+       "dias": 60,
        "frase": "el año parecido no bajó más de aquí al 31 ene 2027",
        "hasta": null,
        "hasta_fecha": "2027-01-31",
@@ -1273,17 +1273,17 @@
     "p50": 9990
    },
    "piso": {
-    "bajo": 9765,
-    "fecha": "2026-12-02",
+    "bajo": 10678,
+    "fecha": "2027-01-10",
     "horizonte": "2027-01-31",
     "n_analogos": 1,
-    "precio": 11230,
+    "precio": 12280,
     "rango": [
-     9765,
-     12577
+     10678,
+     13753
     ],
     "rastros": [
-     "historia/foro_ps5.csv:1112722"
+     "historia/foro_ps5.csv:1125749"
     ],
     "tipo": "analogo"
    },
@@ -1333,8 +1333,8 @@
    ],
    "topes_calculados": [
     7700,
-    11400,
-    12000
+    12500,
+    12800
    ],
    "topes_manual": [
     7500,
@@ -1345,6 +1345,6 @@
    "topes_origen": "fracciones"
   }
  },
- "vence": "2026-12-31",
+ "vence": "2027-01-01",
  "version": 1
 }
