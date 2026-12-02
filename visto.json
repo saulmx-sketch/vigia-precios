@@ -11,37 +11,37 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-02 10:35"
+   "visto": "2026-12-02 10:49"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-02 10:35"
+   "visto": "2026-12-02 10:49"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-02 10:35"
+   "visto": "2026-12-02 10:49"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-02 10:35"
+   "visto": "2026-12-02 10:49"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-02 10:35"
+   "visto": "2026-12-02 10:49"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-02 10:35"
+   "visto": "2026-12-02 10:49"
   }
  },
  "cupones_cosechados": {
@@ -226,7 +226,6 @@
   }
  },
  "diag_amazon": [
-  "12-01 20:22 busqueda ok; ficha B0G76569Q9 ok",
   "12-01 20:36 busqueda ok",
   "12-01 20:50 busqueda ok",
   "12-01 21:04 busqueda ok; ficha B0FTP523RH ok; ficha B09SYJ9NNX ok; ficha B0F6968Y5G ok; ficha B0G76PM4FZ ok",
@@ -285,7 +284,8 @@
   "12-02 09:40 busqueda ok",
   "12-02 09:54 busqueda 200 de 2290 bytes, reintento ok; ficha B0HFP4SF5S ok",
   "12-02 10:08 busqueda ok",
-  "12-02 10:36 busqueda ok; ficha B0FTP523RH ok; ficha B09SYJ9NNX ok; ficha B0G76YF472 ok"
+  "12-02 10:23 busqueda 200 de 2283 bytes, reintento ok",
+  "12-02 10:49 busqueda ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G75WQKTT ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1673,7 +1673,7 @@
    false,
    "ps5",
    12499.0,
-   1796229357
+   1796230185
   ],
   "B0G4NPJB3K": [
    15523.65,
@@ -1697,7 +1697,7 @@
    false,
    "ps5",
    12948.0,
-   1796225131
+   1796230185
   ],
   "B0G76569Q9": [
    13323.65,
@@ -1729,7 +1729,7 @@
    false,
    "ps5",
    14498.0,
-   1796229357
+   1796230185
   ],
   "B0G86XR6F3": [
    15848.0,
