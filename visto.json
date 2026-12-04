@@ -1,7 +1,7 @@
 {
  "agotados": {},
  "ausente": {
-  "Cyberpuerta|ps5|digital": 2
+  "Cyberpuerta|ps5|digital": 3
  },
  "avisado": {},
  "avisado_nivel": {},
@@ -13,13 +13,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-04 10:29"
+   "visto": "2026-12-04 10:43"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-04 10:29"
+   "visto": "2026-12-04 10:43"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -31,19 +31,19 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-04 10:29"
+   "visto": "2026-12-04 10:43"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-04 10:29"
+   "visto": "2026-12-04 10:43"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-04 10:29"
+   "visto": "2026-12-04 10:43"
   }
  },
  "cupones_cosechados": {
@@ -228,7 +228,6 @@
   }
  },
  "diag_amazon": [
-  "12-03 20:39 busqueda ok",
   "12-03 20:52 busqueda ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76PM4FZ ok",
   "12-03 21:06 busqueda ok; ficha B0G76569Q9 ok; ficha B0G75WQKTT ok",
   "12-03 21:20 busqueda 200 de 2288 bytes, reintento ok",
@@ -287,7 +286,8 @@
   "12-04 09:47 busqueda ok; ficha B0G75WQKTT ok",
   "12-04 10:01 busqueda ok; ficha B0G76569Q9 ok",
   "12-04 10:15 busqueda ok",
-  "12-04 10:29 busqueda ok; ficha B0G76PM4FZ ok"
+  "12-04 10:29 busqueda ok; ficha B0G76PM4FZ ok",
+  "12-04 10:43 busqueda ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1669,7 +1669,7 @@
    false,
    "ps5",
    12499.0,
-   1796398415
+   1796402595
   ],
   "B0G4NPJB3K": [
    15529.64,
@@ -1725,7 +1725,7 @@
    false,
    "ps5",
    14498.0,
-   1796398415
+   1796402595
   ],
   "B0G86XR6F3": [
    15848.0,
