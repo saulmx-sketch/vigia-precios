@@ -11,37 +11,37 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-04 02:16"
+   "visto": "2026-12-04 02:31"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-04 02:16"
+   "visto": "2026-12-04 02:31"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-04 02:16"
+   "visto": "2026-12-04 02:31"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-04 02:16"
+   "visto": "2026-12-04 02:31"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-04 02:16"
+   "visto": "2026-12-04 02:31"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-04 02:16"
+   "visto": "2026-12-04 02:31"
   }
  },
  "cupones_cosechados": {
@@ -226,7 +226,6 @@
   }
  },
  "diag_amazon": [
-  "12-03 12:28 busqueda 200 de 2283 bytes, reintento ok",
   "12-03 12:42 busqueda ok; ficha B0FTP523RH ok; ficha B0G76PM4FZ ok; ficha B0G76YF472 ok",
   "12-03 12:56 busqueda ok; ficha B0G76569Q9 ok; ficha B0G75WQKTT ok",
   "12-03 13:10 busqueda ok",
@@ -285,7 +284,8 @@
   "12-04 01:33 busqueda ok",
   "12-04 01:48 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
   "12-04 02:02 busqueda 503 de 1669 bytes, reintento ok",
-  "12-04 02:17 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok"
+  "12-04 02:17 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
+  "12-04 02:31 busqueda ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -642,7 +642,7 @@
  "promos_bancos": {
   "tiendas": {
    "Amazon": {
-    "error": "",
+    "error": "https://www.amazon.com.mx/msi?ref_=footer_pay_ins respondio 503 de 1669 bytes",
     "filas": [
      {
       "banco": "tarjetas participantes",
@@ -707,7 +707,7 @@
       "vigente": null
      }
     ],
-    "leido": "2026-12-03 20:25"
+    "leido": "2026-12-04 02:31"
    },
    "BBVA": {
     "error": "",
@@ -1513,41 +1513,27 @@
       "vigente": false
      }
     ],
-    "leido": "2026-12-03 20:25"
+    "leido": "2026-12-04 02:31"
    },
    "Liverpool": {
-    "error": "respondio sin filas (antes 2): se conservan las anteriores",
+    "error": "",
     "filas": [
-     {
-      "banco": "BBVA",
-      "beneficio": "Promoción: ¡En este Cyber Monday obtén hasta 10% d e bonificación en compras a meses sin intereses con tus Tarjetas de Crédito BBVA! Promoción válida solo el 30",
-      "meses": [],
-      "minimo": null,
-      "tipo": "bonificacion",
-      "titulo": "BBVA",
-      "tope": null,
-      "unidad": null,
-      "url": "https://gcp-na-assets.contentstack.com/v3/assets/blt339516d00dd80f86/blt5d68fab11f86393f/6b0703ec7031a743ddec6543/rest_bbva_301126.pdf?branch=pro",
-      "valor": null,
-      "vigencia": "",
-      "vigente": null
-     },
      {
       "banco": "PayPal",
       "beneficio": "El % de descuento depende de la sección o departame nto que tenga activo durante la vigencia de esta promoción el producto elegido , éste se muestra en color ro",
       "meses": [],
       "minimo": null,
       "tipo": "bonificacion",
-      "titulo": "PayPal",
+      "titulo": "rest_paypal_021226.pdf",
       "tope": null,
       "unidad": null,
-      "url": "https://gcp-na-assets.contentstack.com/v3/assets/blt339516d00dd80f86/blta4765f6ba3311524/6b0703ecca3d8d7cfdd979e5/rest_paypal_271126.pdf?branch=pro",
+      "url": "https://gcp-na-assets.contentstack.com/v3/assets/blt339516d00dd80f86/bltd90e634eb5e3a954/6b10281e7052787c6ab4032d/rest_paypal_021226.pdf?branch=pro",
       "valor": null,
-      "vigencia": "Del 27 al 30 de noviembre de 2026",
-      "vigente": false
+      "vigencia": "Del 4 al 6 de diciembre de 2026",
+      "vigente": true
      }
     ],
-    "leido": "2026-12-03 20:25"
+    "leido": "2026-12-04 02:31"
    },
    "Samsung": {
     "error": "",
