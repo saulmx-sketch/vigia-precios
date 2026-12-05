@@ -16,13 +16,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-04 17:54"
+   "visto": "2026-12-04 18:08"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-04 17:54"
+   "visto": "2026-12-04 18:08"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -34,19 +34,19 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-04 17:54"
+   "visto": "2026-12-04 18:08"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-04 17:54"
+   "visto": "2026-12-04 18:08"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-04 17:54"
+   "visto": "2026-12-04 18:08"
   }
  },
  "cupones_cosechados": {
@@ -231,7 +231,6 @@
   }
  },
  "diag_amazon": [
-  "12-04 04:12 busqueda 503 de 1669 bytes, reintento ok",
   "12-04 04:26 busqueda 200 de 2288 bytes, reintento ok",
   "12-04 04:40 busqueda ok",
   "12-04 04:55 busqueda 200 de 2280 bytes, reintento ok; ficha B0FTP523RH ok; ficha B0G76PM4FZ ok; ficha B0G76YF472 ok",
@@ -290,7 +289,8 @@
   "12-04 17:12 busqueda ok",
   "12-04 17:26 busqueda 200 de 2283 bytes, reintento ok",
   "12-04 17:40 busqueda ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76PM4FZ ok",
-  "12-04 17:54 busqueda ok; ficha B0G75WQKTT ok"
+  "12-04 17:54 busqueda ok; ficha B0G75WQKTT ok",
+  "12-04 18:09 busqueda 200 de 2283 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1643,12 +1643,12 @@
    1796377396
   ],
   "B0D9WTKV1B": [
-   18766.62,
+   18907.22,
    "Amazon México",
    false,
    "ps5",
-   18766.62,
-   1796377396
+   18907.22,
+   1796429286
   ],
   "B0F6968Y5G": [
    18750.0,
@@ -1664,7 +1664,7 @@
    false,
    "ps5",
    14699.0,
-   1796377396
+   1796429286
   ],
   "B0FTP523RH": [
    12499.0,
@@ -1672,15 +1672,15 @@
    false,
    "ps5",
    12499.0,
-   1796427628
+   1796429286
   ],
   "B0G4NPJB3K": [
-   15529.64,
+   15529.98,
    "Amazon México",
    false,
    "ps5",
-   15529.64,
-   1796377396
+   15529.98,
+   1796429286
   ],
   "B0G756CBJ1": [
    27198.0,
@@ -1688,7 +1688,7 @@
    false,
    "ps5",
    27198.0,
-   1796377396
+   1796429286
   ],
   "B0G75WQKTT": [
    12998.0,
@@ -1696,7 +1696,7 @@
    false,
    "ps5",
    12998.0,
-   1796428460
+   1796429286
   ],
   "B0G76569Q9": [
    13329.98,
@@ -1704,7 +1704,7 @@
    false,
    "ps5",
    13329.98,
-   1796425124
+   1796429286
   ],
   "B0G76PM4FZ": [
    16998.0,
@@ -1712,7 +1712,7 @@
    false,
    "ps5",
    16998.0,
-   1796427628
+   1796429286
   ],
   "B0G76R6X1Z": [
    15806.23,
@@ -1720,7 +1720,7 @@
    false,
    "ps5",
    15806.23,
-   1796377396
+   1796429286
   ],
   "B0G76YF472": [
    14498.0,
@@ -1728,7 +1728,7 @@
    false,
    "ps5",
    14498.0,
-   1796427628
+   1796429286
   ],
   "B0G86XR6F3": [
    15848.0,
@@ -1736,15 +1736,15 @@
    false,
    "ps5",
    15848.0,
-   1796377396
+   1796429286
   ],
   "B0GH2GJD6J": [
-   16912.78,
+   16929.38,
    "Amazon México",
    false,
    "ps5",
-   16912.78,
-   1796377396
+   16929.38,
+   1796429286
   ],
   "B0H76XJTG2": [
    37961.23,
