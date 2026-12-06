@@ -16,13 +16,13 @@
    "precio": 12489.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-06 09:16"
+   "visto": "2026-12-06 09:29"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-06 09:16"
+   "visto": "2026-12-06 09:29"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -34,19 +34,19 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-06 09:16"
+   "visto": "2026-12-06 09:29"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-06 09:16"
+   "visto": "2026-12-06 09:29"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-06 09:16"
+   "visto": "2026-12-06 09:29"
   }
  },
  "cupones_cosechados": {
@@ -231,7 +231,6 @@
   }
  },
  "diag_amazon": [
-  "12-05 19:21 busqueda ok",
   "12-05 19:35 busqueda 200 de 2282 bytes, reintento ok",
   "12-05 19:49 busqueda 200 de 2288 bytes, reintento ok; ficha B0FTP523RH ok; ficha B09SYJ9NNX ok; ficha B0G76YF472 ok",
   "12-05 20:04 busqueda 200 de 2283 bytes, reintento ok; ficha B0G76569Q9 ok; ficha B0G75WQKTT ok; ficha B0G76PM4FZ ok",
@@ -290,7 +289,8 @@
   "12-06 08:33 busqueda 503 de 1669 bytes, reintento ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok",
   "12-06 08:48 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
   "12-06 09:02 busqueda ok",
-  "12-06 09:16 busqueda ok"
+  "12-06 09:16 busqueda ok",
+  "12-06 09:31 busqueda 200 de 2282 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -647,7 +647,7 @@
  "promos_bancos": {
   "tiendas": {
    "Amazon": {
-    "error": "",
+    "error": "https://www.amazon.com.mx/msi?ref_=footer_pay_ins respondio 503 de 1669 bytes",
     "filas": [
      {
       "banco": "tarjetas participantes",
@@ -712,7 +712,7 @@
       "vigente": null
      }
     ],
-    "leido": "2026-12-06 03:22"
+    "leido": "2026-12-06 09:29"
    },
    "BBVA": {
     "error": "",
@@ -1518,7 +1518,7 @@
       "vigente": false
      }
     ],
-    "leido": "2026-12-06 03:22"
+    "leido": "2026-12-06 09:29"
    },
    "Liverpool": {
     "error": "",
@@ -1538,7 +1538,7 @@
       "vigente": true
      }
     ],
-    "leido": "2026-12-06 03:22"
+    "leido": "2026-12-06 09:29"
    },
    "Samsung": {
     "error": "",
@@ -1648,7 +1648,7 @@
    false,
    "ps5",
    18965.12,
-   1796568452
+   1796571000
   ],
   "B0F6968Y5G": [
    18750.0,
@@ -1664,7 +1664,7 @@
    false,
    "ps5",
    14699.0,
-   1796568452
+   1796571000
   ],
   "B0FTP523RH": [
    12489.0,
@@ -1672,7 +1672,7 @@
    false,
    "ps5",
    12489.0,
-   1796568452
+   1796571000
   ],
   "B0G4NPJB3K": [
    15529.89,
@@ -1680,7 +1680,7 @@
    false,
    "ps5",
    15529.89,
-   1796568452
+   1796571000
   ],
   "B0G756CBJ1": [
    27188.0,
@@ -1688,7 +1688,7 @@
    false,
    "ps5",
    27188.0,
-   1796568452
+   1796571000
   ],
   "B0G75WQKTT": [
    12988.0,
@@ -1696,7 +1696,7 @@
    false,
    "ps5",
    12988.0,
-   1796568452
+   1796571000
   ],
   "B0G76569Q9": [
    13319.89,
@@ -1704,7 +1704,7 @@
    false,
    "ps5",
    13319.89,
-   1796568452
+   1796571000
   ],
   "B0G76PM4FZ": [
    16988.0,
@@ -1712,7 +1712,7 @@
    false,
    "ps5",
    16988.0,
-   1796568452
+   1796571000
   ],
   "B0G76R6X1Z": [
    15806.23,
@@ -1720,7 +1720,7 @@
    false,
    "ps5",
    15806.23,
-   1796568452
+   1796571000
   ],
   "B0G76YF472": [
    14488.0,
@@ -1728,7 +1728,7 @@
    false,
    "ps5",
    14488.0,
-   1796568452
+   1796571000
   ],
   "B0G86XR6F3": [
    15848.0,
@@ -1736,7 +1736,7 @@
    false,
    "ps5",
    15848.0,
-   1796568452
+   1796571000
   ],
   "B0GH2GJD6J": [
    16881.57,
@@ -1744,7 +1744,7 @@
    false,
    "ps5",
    16881.57,
-   1796568452
+   1796571000
   ],
   "B0H76XJTG2": [
    37961.23,
