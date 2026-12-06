@@ -16,13 +16,13 @@
    "precio": 12489.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-06 00:34"
+   "visto": "2026-12-06 00:48"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-06 00:34"
+   "visto": "2026-12-06 00:48"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -34,19 +34,19 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-06 00:34"
+   "visto": "2026-12-06 00:48"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-06 00:34"
+   "visto": "2026-12-06 00:48"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-06 00:34"
+   "visto": "2026-12-06 00:48"
   }
  },
  "cupones_cosechados": {
@@ -231,7 +231,6 @@
   }
  },
  "diag_amazon": [
-  "12-05 10:42 busqueda ok",
   "12-05 10:56 busqueda 200 de 2282 bytes, reintento ok",
   "12-05 11:10 busqueda ok",
   "12-05 11:24 busqueda 200 de 2282 bytes, reintento ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok",
@@ -290,7 +289,8 @@
   "12-05 23:53 busqueda 503 de 1669 bytes, reintento ok",
   "12-06 00:06 busqueda ok",
   "12-06 00:20 busqueda ok",
-  "12-06 00:34 busqueda ok"
+  "12-06 00:34 busqueda ok",
+  "12-06 00:49 busqueda 200 de 2281 bytes, reintento ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1672,7 +1672,7 @@
    false,
    "ps5",
    12489.0,
-   1796535462
+   1796539715
   ],
   "B0G4NPJB3K": [
    15529.89,
@@ -1704,7 +1704,7 @@
    false,
    "ps5",
    13319.89,
-   1796535462
+   1796539715
   ],
   "B0G76PM4FZ": [
    16988.0,
@@ -1728,7 +1728,7 @@
    false,
    "ps5",
    14488.0,
-   1796535462
+   1796539715
   ],
   "B0G86XR6F3": [
    15848.0,
