@@ -9,20 +9,23 @@
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
- "caida_desde": {},
+ "caida_desde": {
+  "Gameplanet": "2026-12-06T01:49+00:00",
+  "Soriana": "2026-12-06T01:49+00:00"
+ },
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-05 19:34"
+   "visto": "2026-12-05 19:49"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-05 19:34"
+   "visto": "2026-12-05 19:49"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -40,7 +43,7 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-05 19:34"
+   "visto": "2026-12-05 19:49"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -231,7 +234,6 @@
   }
  },
  "diag_amazon": [
-  "12-05 05:33 busqueda 503 de 1669 bytes, reintento ok",
   "12-05 05:47 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
   "12-05 06:02 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
   "12-05 06:17 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
@@ -290,7 +292,8 @@
   "12-05 18:53 busqueda 200 de 2282 bytes, reintento ok; ficha B0G76569Q9 ok; ficha B0G75WQKTT ok; ficha B0G76PM4FZ ok",
   "12-05 19:07 busqueda ok",
   "12-05 19:21 busqueda ok",
-  "12-05 19:35 busqueda 200 de 2282 bytes, reintento ok"
+  "12-05 19:35 busqueda 200 de 2282 bytes, reintento ok",
+  "12-05 19:49 busqueda 200 de 2288 bytes, reintento ok; ficha B0FTP523RH ok; ficha B09SYJ9NNX ok; ficha B0G76YF472 ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -301,10 +304,10 @@
   "Cyberpuerta": 0,
   "Elektra": 0,
   "Foro": 0,
-  "Gameplanet": 0,
+  "Gameplanet": 1,
   "Liverpool": 0,
   "Samsung": 0,
-  "Soriana": 0
+  "Soriana": 1
  },
  "promos": {
   "cerradas": {
@@ -1624,7 +1627,10 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {},
+ "ultimo_error": {
+  "Gameplanet": "Gameplanet respondio 403 (6677 bytes)",
+  "Soriana": "Soriana respondio 403 (15 bytes) sin el bloque ld+json ItemList"
+ },
  "vendedor_amazon": {
   "B09SYJ9NNX": [
    6999.0,
@@ -1632,7 +1638,7 @@
    false,
    "ps5",
    6999.0,
-   1796517533
+   1796521760
   ],
   "B09SYJNFGQ": [
    14209.4,
@@ -1672,7 +1678,7 @@
    false,
    "ps5",
    12499.0,
-   1796517533
+   1796521760
   ],
   "B0G4NPJB3K": [
    15529.89,
@@ -1728,7 +1734,7 @@
    false,
    "ps5",
    14498.0,
-   1796517533
+   1796521760
   ],
   "B0G86XR6F3": [
    15848.0,
