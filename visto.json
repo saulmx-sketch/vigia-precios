@@ -16,13 +16,13 @@
    "precio": 12489.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-06 01:30"
+   "visto": "2026-12-06 01:44"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-06 01:30"
+   "visto": "2026-12-06 01:44"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -34,19 +34,19 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-06 01:30"
+   "visto": "2026-12-06 01:44"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-06 01:30"
+   "visto": "2026-12-06 01:44"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-06 01:30"
+   "visto": "2026-12-06 01:44"
   }
  },
  "cupones_cosechados": {
@@ -231,7 +231,6 @@
   }
  },
  "diag_amazon": [
-  "12-05 11:38 busqueda ok; ficha B0G75WQKTT ok; ficha B0G76PM4FZ ok",
   "12-05 11:52 busqueda 200 de 2282 bytes, reintento ok",
   "12-05 12:06 busqueda ok",
   "12-05 12:20 busqueda ok",
@@ -290,7 +289,8 @@
   "12-06 00:49 busqueda 200 de 2281 bytes, reintento ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok",
   "12-06 01:03 busqueda ok; ficha B0G75WQKTT ok; ficha B0G76PM4FZ ok; ficha B0G756CBJ1 ok",
   "12-06 01:17 busqueda ok",
-  "12-06 01:30 busqueda ok"
+  "12-06 01:30 busqueda ok",
+  "12-06 01:45 busqueda 200 de 2283 bytes, reintento ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
