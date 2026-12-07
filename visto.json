@@ -16,13 +16,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-07 04:31"
+   "visto": "2026-12-07 04:45"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-07 04:31"
+   "visto": "2026-12-07 04:45"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -34,19 +34,19 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-07 04:31"
+   "visto": "2026-12-07 04:45"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-07 04:31"
+   "visto": "2026-12-07 04:45"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-07 04:31"
+   "visto": "2026-12-07 04:45"
   }
  },
  "cupones_cosechados": {
@@ -231,7 +231,6 @@
   }
  },
  "diag_amazon": [
-  "12-06 14:42 busqueda ok",
   "12-06 14:56 busqueda 200 de 2282 bytes, reintento ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok",
   "12-06 15:10 busqueda ok; ficha B0G75WQKTT ok; ficha B0G76PM4FZ ok",
   "12-06 15:24 busqueda ok",
@@ -290,7 +289,8 @@
   "12-07 03:48 busqueda 200 de 2282 bytes, reintento ok",
   "12-07 04:02 busqueda ok",
   "12-07 04:17 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX 503 de 322 bytes",
-  "12-07 04:31 busqueda ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok"
+  "12-07 04:31 busqueda ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok",
+  "12-07 04:45 busqueda ok; ficha B0G76569Q9 ok; ficha B0G75WQKTT ok; ficha B0G76PM4FZ ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1696,15 +1696,15 @@
    false,
    "ps5",
    12998.0,
-   1796636061
+   1796640309
   ],
   "B0G76569Q9": [
-   13329.89,
+   13328.08,
    "Amazon México",
    false,
    "ps5",
-   13329.89,
-   1796639465
+   13328.08,
+   1796640309
   ],
   "B0G76PM4FZ": [
    16998.0,
@@ -1712,7 +1712,7 @@
    false,
    "ps5",
    16998.0,
-   1796636061
+   1796640309
   ],
   "B0G76R6X1Z": [
    15797.99,
