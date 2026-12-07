@@ -1,12 +1,4 @@
 {
- "Amazon|ps5|digital": {
-  "leido": "2026-12-06 23:50",
-  "nota": "hasta 15 meses sin intereses con BBVA",
-  "precio": 12499.0,
-  "producto": "PS5 Digital (sin lector)",
-  "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-  "vendedor": "Amazon México"
- },
  "Chedraui|ps5|digital": {
   "leido": "2026-11-27 03:00",
   "nota": "",
@@ -25,7 +17,7 @@
  },
  "Liverpool|ps5|digital": {
   "leido": "2026-11-25 20:49",
-  "nota": "Liverpool anuncia promoción con PayPal: \"El % de descuento depende de la sección o departame nto que tenga activo durante la vigencia de esta promoción el producto elegido , éste se muestra e…\" (sin probar; revísala en la página)",
+  "nota": "",
   "precio": 12499.0,
   "producto": "PS5 Digital (sin lector)",
   "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
