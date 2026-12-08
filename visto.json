@@ -20,13 +20,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-08 07:20"
+   "visto": "2026-12-08 07:34"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-08 07:20"
+   "visto": "2026-12-08 07:34"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -44,13 +44,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-08 07:20"
+   "visto": "2026-12-08 07:34"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-08 07:20"
+   "visto": "2026-12-08 07:34"
   }
  },
  "cupones_cosechados": {
@@ -235,7 +235,6 @@
   }
  },
  "diag_amazon": [
-  "12-07 17:27 busqueda ok",
   "12-07 17:41 busqueda ok",
   "12-07 17:55 busqueda ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok",
   "12-07 18:09 busqueda ok; ficha B0G75WQKTT ok; ficha B0G76PM4FZ ok; ficha B0G756CBJ1 ok",
@@ -294,7 +293,8 @@
   "12-08 06:39 busqueda ok",
   "12-08 06:53 busqueda ok",
   "12-08 07:06 busqueda ok",
-  "12-08 07:20 busqueda ok"
+  "12-08 07:20 busqueda ok",
+  "12-08 07:34 busqueda ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1676,7 +1676,7 @@
    false,
    "ps5",
    12499.0,
-   1796732635
+   1796736877
   ],
   "B0G4NPJB3K": [
    15529.2,
@@ -1708,7 +1708,7 @@
    false,
    "ps5",
    13329.2,
-   1796732635
+   1796736877
   ],
   "B0G76PM4FZ": [
    16998.0,
@@ -1732,7 +1732,7 @@
    false,
    "ps5",
    14498.0,
-   1796732635
+   1796736877
   ],
   "B0G86XR6F3": [
    15848.0,
