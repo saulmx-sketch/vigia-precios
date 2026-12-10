@@ -11,20 +11,22 @@
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
- "caida_desde": {},
+ "caida_desde": {
+  "Liverpool": "2026-12-10T12:50+00:00"
+ },
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|ps5|digital": {
    "precio": 12479.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-10 06:36"
+   "visto": "2026-12-10 06:50"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-10 06:36"
+   "visto": "2026-12-10 06:50"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -36,7 +38,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-10 06:36"
+   "visto": "2026-12-10 06:50"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
@@ -48,7 +50,7 @@
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-10 06:36"
+   "visto": "2026-12-10 06:50"
   }
  },
  "cupones_cosechados": {
@@ -233,7 +235,6 @@
   }
  },
  "diag_amazon": [
-  "12-09 16:45 busqueda ok",
   "12-09 16:59 busqueda ok",
   "12-09 17:13 busqueda 200 de 2288 bytes, reintento ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok",
   "12-09 17:27 busqueda ok; ficha B0G76PM4FZ ok; ficha B0G75WQKTT ok; ficha B0G756CBJ1 ok",
@@ -292,7 +293,8 @@
   "12-10 05:54 busqueda 200 de 2283 bytes, reintento ok; ficha B0G76YF472 ok; ficha B0G75WQKTT ok; ficha B0G756CBJ1 ok",
   "12-10 06:08 busqueda ok",
   "12-10 06:22 busqueda 200 de 2288 bytes, reintento ok",
-  "12-10 06:36 busqueda ok"
+  "12-10 06:36 busqueda ok",
+  "12-10 06:50 busqueda ok; ficha B0FTP523RH ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -304,7 +306,7 @@
   "Elektra": 0,
   "Foro": 0,
   "Gameplanet": 0,
-  "Liverpool": 0,
+  "Liverpool": 1,
   "Samsung": 0,
   "Soriana": 0
  },
@@ -1626,7 +1628,9 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {},
+ "ultimo_error": {
+  "Liverpool": "Liverpool: ninguna de 4 fichas se pudo leer"
+ },
  "vendedor_amazon": {
   "B09SYJ9NNX": [
    6999.0,
@@ -1674,7 +1678,7 @@
    false,
    "ps5",
    12479.0,
-   1796902783
+   1796907023
   ],
   "B0G4NPJB3K": [
    15298.0,
@@ -1706,7 +1710,7 @@
    false,
    "ps5",
    13078.0,
-   1796902783
+   1796907023
   ],
   "B0G76PM4FZ": [
    16978.0,
@@ -1714,7 +1718,7 @@
    false,
    "ps5",
    16978.0,
-   1796902783
+   1796907023
   ],
   "B0G76R6X1Z": [
    15797.99,
