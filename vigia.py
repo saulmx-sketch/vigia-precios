@@ -383,12 +383,16 @@ def oferta(prod, tienda, titulo, precio, url, vendedor="", nota="", importado=Fa
     oficial = vendedor_oficial(prod, tienda, vendedor)
     if req.get("solo_vendedor_oficial") and not oficial:
         return None
+    # el vendedor ya dice que viene de fuera aunque la ficha llegue sin la frase de importacion (revisor H2, 10 dic 2026)
+    if tienda == "Amazon" and re.search(r"estados\s+unidos|amazon\s*global", vendedor or "", re.I):
+        importado = True
     if importado and not req.get("permite_importados"):
         return None
     paga = float(precio)
     if importado:  # el cargo real solo se ve en el carrito o al pagar: aqui va estimado y se dice
         est = float(req.get("importacion_estimada", 0.2))
         paga = round(paga * (1 + est), 2)
+        nota = re.sub(r";?\s*importado: ficha [^;]*\(sin leer\)", "", nota or "").strip("; ")   # revisor H7: sin duplicar
         nota = "; ".join(x for x in [nota, "importado: ficha ${:,.0f} + cargo de importacion estimado {:.0f} % (sin leer)".format(precio, est * 100)] if x)
     elif not oficial:
         nota = "; ".join(x for x in [nota, "vendedor tercero"] if x)
@@ -1802,6 +1806,8 @@ def devolucion_de_banco(texto):
 
 def aviso_foro(prods, it):
     for prod in prods:
+        if not prod.get("foro"):
+            continue   # producto sin foro (microSD, 10 dic 2026; revisor H1): el foro no deja ver vendedor ni importacion
         var = variante(prod, it["titulo"])
         if var:
             break
@@ -2446,6 +2452,22 @@ def selftest():
     assert topes(ms, var_por_id(ms, "vig-64")) == (430, 480, 520)
     assert oferta(ms, "Amazon", he, 692.37, "u", "Remates de Almacén", importado=True) is None   # tercero: fuera
     assert clave_de(prods, "Amazon", "SanDisk alta resistencia 64 GB") == "Amazon|microsd-64|he-64"
+    # revisor H2: vendedor "Amazon Estados Unidos" con la ficha sin la frase de importacion: igual suma el 17 %, una vez
+    o2 = oferta(ms, "Amazon", he, 692.37, "u", "Amazon Estados Unidos", importado=False)
+    assert o2["precio"] == 810.07 and o2["nota"].count("importado") == 1, o2
+    o3 = oferta(ms, "Amazon", he, 480, "u", "Amazon Estados Unidos", nota=o2["nota"], importado=True)
+    assert o3["precio"] == 561.6 and o3["nota"].count("importado") == 1, o3      # revisor H7: nota sin duplicar
+    # revisor H4: kits, paquetes, otras lineas de SanDisk y otra marca que nombra a SanDisk no casan
+    for t in ["Camara de seguridad Tapo C200 con microSD SanDisk 64 GB incluida",
+              "Kit camara de seguridad WiFi + tarjeta micro SD SanDisk 64GB",
+              "SanDisk alta resistencia micro SD 64GB x2", "SanDisk alta resistencia microSD 64 GB 2 unidades",
+              "SanDisk Ultra 64GB micro SD para camara de seguridad", "SanDisk Extreme micro SD 64GB camaras de vigilancia",
+              "Tarjeta Micro SD 64GB alta resistencia compatible con SanDisk"]:
+        assert variante(ms, t) is None, t
+    # revisor H1: el foro no avisa de microSD (el producto no lleva foro), aunque el hilo diga SanDisk o sea otra marca
+    for t in ["Kingston High Endurance microSD 64GB", "SanDisk High Endurance microSD 64GB",
+              "memoria micro sd 64GB para camara de seguridad Steren"]:
+        assert aviso_foro(prods, {"titulo": t, "tienda": "Amazon", "precio_txt": "$289", "descripcion": ""}) is None, t
     # Gameplanet: titulos reales de su catalogo del 24 nov 2026 (precio de la ficha; vendedor leido del ld+json)
     casos_gp = [
         ("CONSOLA PLAYSTATION 5 DIGITAL FORTNITE FLOWERING", 10999.99, "Gameplanet", "digital"),
