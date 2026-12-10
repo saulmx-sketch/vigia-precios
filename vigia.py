@@ -2464,6 +2464,12 @@ def selftest():
               "SanDisk Ultra 64GB micro SD para camara de seguridad", "SanDisk Extreme micro SD 64GB camaras de vigilancia",
               "Tarjeta Micro SD 64GB alta resistencia compatible con SanDisk"]:
         assert variante(ms, t) is None, t
+    # revisor S1 (segunda pasada): las exclusiones no tumban tarjetas buenas (sus Tapo, "+ adaptador", "4K Ultra HD")
+    for t, esperado in [("SanDisk High Endurance microSD 64GB compatible con cámaras Tapo", "he-64"),
+                        ("SanDisk MAX Endurance microSD 64GB + adaptador SD", "he-64"),
+                        ("SanDisk microSD 64GB para videovigilancia 4K Ultra HD", "vig-64")]:
+        v = variante(ms, t)
+        assert v and v["id"] == esperado, (t, v and v["id"])
     # revisor H1: el foro no avisa de microSD (el producto no lleva foro), aunque el hilo diga SanDisk o sea otra marca
     for t in ["Kingston High Endurance microSD 64GB", "SanDisk High Endurance microSD 64GB",
               "memoria micro sd 64GB para camara de seguridad Steren"]:

@@ -130,8 +130,8 @@
     "vendedor_oficial": {"Amazon": "^\\s*amazon(\\s+(m[eé]xico|estados\\s+unidos))?\\s*$"}
    },
    "variantes": [
-    {"id": "he-64", "nombre": "SanDisk alta resistencia 64 GB", "todas": ["alta\\s+resistencia|high\\s+endurance|max\\s+endurance", "\\b64\\s*gb\\b|-064g-"], "ninguna": ["paquete|\\bpack\\b|\\b\\d\\s*x\\s|\\bx\\s*\\d\\b|inclu[iy]|\\bkit\\b|\\+|\\b\\d\\s*(unidades|piezas|pzas)\\b|twin|tapo|c[aá]mara\\s+(ip|wi-?fi)|compatible\\s+con\\s+sandisk|\\b(32|128|256|512)\\s*gb\\b"], "lista": 810},
-    {"id": "vig-64", "nombre": "SanDisk videovigilancia 64 GB", "todas": ["vigilancia|c[aá]mara\\s+de\\s+seguridad", "\\b64\\s*gb\\b|-064g-"], "ninguna": ["paquete|\\bpack\\b|\\b\\d\\s*x\\s|\\bx\\s*\\d\\b|inclu[iy]|\\bkit\\b|\\+|\\b\\d\\s*(unidades|piezas|pzas)\\b|twin|tapo|c[aá]mara\\s+(ip|wi-?fi)|compatible\\s+con\\s+sandisk|\\b(32|128|256|512)\\s*gb\\b", "\\bultra\\b|extreme|\\bevo\\b"], "lista": 611}
+    {"id": "he-64", "nombre": "SanDisk alta resistencia 64 GB", "todas": ["alta\\s+resistencia|high\\s+endurance|max\\s+endurance", "\\b64\\s*gb\\b|-064g-"], "ninguna": ["paquete|\\bpack\\b|\\b\\d\\s*x\\s|\\bx\\s*\\d\\b|inclu[iy]|\\bkit\\b|c[aá]mara[^+]{0,40}\\+|\\+[^+]{0,40}c[aá]mara|\\b\\d\\s*(unidades|piezas|pzas)\\b|twin|compatible\\s+con\\s+sandisk|\\b(32|128|256|512)\\s*gb\\b"], "lista": 810},
+    {"id": "vig-64", "nombre": "SanDisk videovigilancia 64 GB", "todas": ["vigilancia|c[aá]mara\\s+de\\s+seguridad", "\\b64\\s*gb\\b|-064g-"], "ninguna": ["paquete|\\bpack\\b|\\b\\d\\s*x\\s|\\bx\\s*\\d\\b|inclu[iy]|\\bkit\\b|c[aá]mara[^+]{0,40}\\+|\\+[^+]{0,40}c[aá]mara|\\b\\d\\s*(unidades|piezas|pzas)\\b|twin|compatible\\s+con\\s+sandisk|\\b(32|128|256|512)\\s*gb\\b", "\\bultra\\b(?!\\s*hd)|extreme|\\bevo\\b"], "lista": 611}
    ],
    "_foro": "Sin foro a proposito (revisor H1, 10 dic 2026): los hilos no dicen quien vende ni si es importado, y aviso_foro no filtra marca; Saul pidio solo lo que vende Amazon.",
    "tiendas": {
