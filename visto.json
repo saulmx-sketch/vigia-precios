@@ -16,25 +16,25 @@
    "precio": 810.07,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-10 12:56"
+   "visto": "2026-12-10 13:10"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 838.01,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-10 12:56"
+   "visto": "2026-12-10 13:10"
   },
   "Amazon|ps5|digital": {
-   "precio": 12479.0,
+   "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-10 12:56"
+   "visto": "2026-12-10 13:10"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-10 12:56"
+   "visto": "2026-12-10 13:10"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -46,19 +46,19 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-10 12:56"
+   "visto": "2026-12-10 13:10"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-10 12:56"
+   "visto": "2026-12-10 13:10"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-10 12:56"
+   "visto": "2026-12-10 13:10"
   }
  },
  "cupones_cosechados": {
@@ -243,8 +243,6 @@
   }
  },
  "diag_amazon": [
-  "12-10 00:55 busqueda ok",
-  "12-10 01:08 busqueda ok",
   "12-10 01:25 busqueda 200 de 2282 bytes, reintento ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok",
   "12-10 01:39 busqueda 200 de 2282 bytes, reintento ok; ficha B0G76PM4FZ ok; ficha B0G76569Q9 ok; ficha B0G75WQKTT ok",
   "12-10 01:53 busqueda ok; ficha B0G756CBJ1 ok",
@@ -302,7 +300,9 @@
   "12-10 12:42 busqueda ok; ficha B0FTP523RH ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok",
   "12-10 12:42 busqueda ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok; ficha B0HKPPTV1X ok",
   "12-10 12:56 busqueda ok; ficha B0G76YF472 ok; ficha B0G75WQKTT ok",
-  "12-10 12:56 busqueda ok; busqueda ok; busqueda ok"
+  "12-10 12:56 busqueda ok; busqueda ok; busqueda ok",
+  "12-10 13:10 busqueda ok; ficha B0FTP523RH ok; ficha B0G76569Q9 ok; ficha B0G76YF472 ok; ficha B0G75WQKTT ok; ficha B0G76PM4FZ ok",
+  "12-10 13:11 busqueda ok; busqueda ok; busqueda ok; ficha B07X1L86TL ok; ficha B00V5Q1N1I ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1644,7 +1644,7 @@
    false,
    "microsd-64",
    1386.56,
-   1796923886
+   1796929850
   ],
   "B07P3D6Y5B": [
    692.37,
@@ -1660,7 +1660,7 @@
    false,
    "microsd-64",
    2080.25,
-   1796923013
+   1796929850
   ],
   "B084CJ96GT": [
    1201.27,
@@ -1711,12 +1711,12 @@
    1796894311
   ],
   "B0FTP523RH": [
-   12479.0,
+   12499.0,
    "Amazon México",
    false,
    "ps5",
-   12479.0,
-   1796928128
+   12499.0,
+   1796929836
   ],
   "B0FVPMBYDJ": [
    553.5,
@@ -1743,28 +1743,28 @@
    1796924737
   ],
   "B0G75WQKTT": [
-   12978.0,
+   12998.0,
    "Amazon México",
    false,
    "ps5",
-   12978.0,
-   1796928986
+   12998.0,
+   1796929836
   ],
   "B0G76569Q9": [
-   13078.0,
+   13098.0,
    "Amazon México",
    false,
    "ps5",
-   13078.0,
-   1796928128
+   13098.0,
+   1796929836
   ],
   "B0G76PM4FZ": [
-   16978.0,
+   16998.0,
    "Amazon México",
    false,
    "ps5",
-   16978.0,
-   1796928128
+   16998.0,
+   1796929836
   ],
   "B0G76R6X1Z": [
    15797.99,
@@ -1775,12 +1775,12 @@
    1796894311
   ],
   "B0G76YF472": [
-   14478.0,
+   14498.0,
    "Amazon México",
    false,
    "ps5",
-   14478.0,
-   1796928986
+   14498.0,
+   1796929836
   ],
   "B0G86XR6F3": [
    15848.0,
