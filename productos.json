@@ -108,6 +108,37 @@
    "foro": {
     "feeds": ["grupo/ps5", "grupo/playstation", "grupo/consolas", "grupo/videojuegos", "tendencias", "todas"]
    }
+  },
+  {
+   "id": "microsd-64",
+   "nombre": "Memoria microSD 64 GB de alta resistencia (dashcams REDTIGER F9 y camara Tapo TC74)",
+   "marca": "sandisk",
+   "patron": "micro\\s*sd",
+   "_pedido": "Saul 2026-12-10: 64 GB estara bien para camaras de seguridad dentro del departamento y las del auto; construye un vigia adecuado, de la que sea buena para mi. Camaras en su historial de Amazon: 2 REDTIGER F9 (pedido 31 may 2026; microSD de 32 a 256 GB, U3 clase 10, graban en bucle) y 1 Tapo TC74 (13 nov 2026; hasta 512 GB). Sus Tapo C200 con microSD ADATA comunes se le arruinan (perfil de comprador): por eso solo tarjetas hechas para grabar sin parar.",
+   "_variantes": "he-64: SanDisk High Endurance / MAX Endurance 64 GB (alta resistencia, 5,000 h de video en 64 GB). vig-64: SanDisk para videovigilancia / camara de seguridad 64 GB (linea de grabacion continua). Fuera: 32, 128 y 256 GB, paquetes de varias, otras marcas.",
+   "excluir": "lector|reader|estuche|\\bcaja\\b|organizador",
+   "piso": 250,
+   "_fracciones": "Calibradas el 2026-12-10 con las graficas Keepa de dos anios. he-64, ASIN B07P3D6Y5B (vende Amazon Estados Unidos, se paga + importacion estimada 17 %): ficha 2025 entre 210 y 310; desde ene 2026 subio con todas las memorias: minimo 2026 ~480 (mar), tipico abr-oct 570-580, nov-dic 600-690, hoy 692.37 (pagado ~810). Topes en precio pagado: ganga 585 (ficha <= 500), comprar 670 (ficha <= 573), mirar 735 (ficha <= 628). vig-64, ASIN B0FVPMBYDJ (vende Amazon Mexico, sin importacion): desde may 2026 entre 410 y 520, minimo ~410 (oct-nov), hoy 610.76. Topes: 430 / 480 / 520.",
+   "_lista": "Amazon no publica precio de lista de estas memorias: lista = precio pagado del 10 dic 2026 (he-64: 692.37 + 17 % = 810; vig-64: 610.76). Los topes que mandan son los topes_fijos.",
+   "fracciones": [0.722, 0.827, 0.907],
+   "topes_fijos": {"he-64": [585, 670, 735], "vig-64": [430, 480, 520]},
+   "requisitos": {
+    "_regla": "Saul abre la puerta a importados cuando el ahorro lo vale (perfil de comprador, 4 nov 2026); aqui entra Amazon Estados Unidos con su cargo de importacion sumado. Solo lo que vende Amazon (Mexico o Estados Unidos): no terceros ni revendedores de paquetes.",
+    "solo_vendedor_oficial": true,
+    "permite_importados": true,
+    "importacion_estimada": 0.17,
+    "vendedor_oficial": {"Amazon": "^\\s*amazon(\\s+(m[eé]xico|estados\\s+unidos))?\\s*$"}
+   },
+   "variantes": [
+    {"id": "he-64", "nombre": "SanDisk alta resistencia 64 GB", "todas": ["alta\\s+resistencia|high\\s+endurance|max\\s+endurance", "\\b64\\s*gb\\b|-064g-"], "ninguna": ["paquete|\\bpack\\b|\\b\\d\\s*x\\s|incluye|\\b(32|128|256|512)\\s*gb\\b"], "lista": 810},
+    {"id": "vig-64", "nombre": "SanDisk videovigilancia 64 GB", "todas": ["vigilancia|c[aá]mara\\s+de\\s+seguridad", "\\b64\\s*gb\\b|-064g-"], "ninguna": ["paquete|\\bpack\\b|\\b\\d\\s*x\\s|incluye|\\b(32|128|256|512)\\s*gb\\b"], "lista": 611}
+   ],
+   "tiendas": {
+    "Amazon": {"consultas": ["sandisk+high+endurance+64gb", "sandisk+alta+resistencia+microsd"]}
+   },
+   "foro": {
+    "feeds": ["tendencias", "todas"]
+   }
   }
  ]
 }

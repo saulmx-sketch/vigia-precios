@@ -1278,6 +1278,10 @@ def construir(base=AQUI, ahora=None, ctx=None):
                 f.setdefault(k, vacio)
             fijos = (p.get("topes_fijos") or {}).get(v["id"])
             if clave not in PROPIAS:
+                # producto sin pronostico propio (microSD, 10 dic 2026): sus topes_fijos tambien ganan aqui; sin esto
+                # quedaban los de fracciones redondeados a centenas ([600, 700, 700]) y el producto entero se caia
+                if fijos:
+                    f["topes"], f["topes_origen"] = [int(x) for x in fijos], "topes_fijos"
                 continue
             serie = ctx.serie(p["id"], {v["id"]: 1.0})
             pron = pronostico(serie, ctx.analogos(PROPIAS[clave]), hoy, ctx.temporadas, s, sesgo)

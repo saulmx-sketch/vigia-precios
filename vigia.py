@@ -2407,6 +2407,45 @@ def selftest():
     # productos separados: la variante de cada clave del historial se encuentra en su producto
     assert clave_de(prods, "Amazon", "PS5 Digital (sin lector)") == "Amazon|ps5|digital"
     assert clave_de(prods, "Amazon", "Fold8 512 GB") == "Amazon|fold8|normal-512"
+    # microSD 64 GB de alta resistencia: titulos reales de Amazon Mexico del 10 dic 2026 (busquedas del producto)
+    ms = next(x for x in prods if x["id"] == "microsd-64")
+    he = ("SanDisk Tarjeta microSDXC de video de alta resistencia de 64 GB con adaptador para cámara de salpicadero y "
+          "sistemas de monitoreo del hogar - C10, U3, V30, 4K UHD, tarjeta micro SD - SDSQQNR-064G-GN6IA")
+    casos_ms = [
+        (he, 692.37, "Amazon Estados Unidos", True, "he-64"),
+        ("Sandisk Tarjeta microSD especializada para Video vigilancia 64GB", 610.76, "Amazon México", False, "vig-64"),
+        ("SanDisk - Tarjeta microSDXC de 64 GB MAX Endurance con Adaptador para cámaras de Seguridad para el hogar y "
+         "cámaras de salpicadero - C10, U3, V30, 4K UHD, Tarjeta Micro SD - SDSQQVR-064G-GN6IA", 1201.27,
+         "Amazon Estados Unidos", True, "he-64"),
+        ("SANDISK - Tarjeta microSD de 64 GB para cámara de Seguridad", 716.25, "Amazon Estados Unidos", True, "vig-64"),
+        ("SANDISK - Tarjeta microSD de 64 GB, Alta Resistencia y Compatible con 4 K", 714.06, "Amazon México", False, "he-64"),
+        ("SANDISK 128GB High Endurance Video MicroSDXC Card with Adapter for Dash CAM and Home Monitoring Systems - C10, "
+         "U3, V30, 4K UHD, Micro SD Card - SDSQQNR-128G-GN6IA", 883.43, "Amazon Estados Unidos", True, None),
+        ("SanDisk Tarjeta microSDHC de video de alta resistencia de 32 GB con adaptador para cámara de salpicadero y "
+         "sistemas de monitoreo del hogar - C10, U3, V30, 4K UHD, tarjeta micro SD - SDSQQNR-032G-GN6IA", 525.20,
+         "Amazon Estados Unidos", True, None),
+        ("Everything But Stromboli Tarjeta de memoria Micro SD SanDisk de 64 GB de alta resistencia compatible con las "
+         "cámaras inteligentes Wyze Cam v3 Pro y Wyze Cam Outdoor v2 (SDSQQNR-064G-GN6IA). Incluye (1", 891.35,
+         "Everything But Stromboli", False, None),
+        ("SanDisk SDSQUNR-064G-GN3MA Microsdxc Uhs-I Card with Adapter", 344.00, "Amazon México", False, None),
+        ("Amazon Basics Tarjeta de Memoria microSDXC con Adaptador de tamaño Completo, A2, U3, Velocidad de Lectura de "
+         "hasta 100 MB/s, 64 GB, Negra (Paquete de 2)", 1674.62, "Amazon México", False, None)]
+    for titulo, precio, vend, imp, esperado in casos_ms:
+        o = oferta(ms, "Amazon", titulo, precio, "u", vend, importado=imp)
+        assert (o["var"] if o else None) == esperado, (titulo, o and o["var"], esperado)
+        assert not esperado or marca_ok(ms, titulo), titulo
+    gig = ("【5 años de recuperación de datos gratuita】【Dash Cam】GIGASTONE Tarjeta Micro SD de 64 GB, TLC High "
+           "Endurance Pro, velocidad de hasta 95 MB/s, compatible con REDTIGER Rove VIOFO VANTRUE PRUVEEO ARIFAYZ")
+    assert not marca_ok(ms, gig)                                                  # otra marca: leer_amazon la salta
+    o = oferta(ms, "Amazon", he, 692.37, "u", "Amazon Estados Unidos", importado=True)
+    assert o["precio"] == 810.07 and "importado" in o["nota"], o                  # se compara lo que paga (+17 %)
+    assert nivel(o["precio"], ms, var_por_id(ms, "he-64")) is None                # hoy no avisa
+    assert nivel(585, ms, var_por_id(ms, "he-64")) == "GANGA" and nivel(670, ms, var_por_id(ms, "he-64")) == "COMPRAR"
+    assert nivel(735, ms, var_por_id(ms, "he-64")) == "MIRAR"
+    assert nivel(610.76, ms, var_por_id(ms, "vig-64")) is None and nivel(480, ms, var_por_id(ms, "vig-64")) == "COMPRAR"
+    assert topes(ms, var_por_id(ms, "vig-64")) == (430, 480, 520)
+    assert oferta(ms, "Amazon", he, 692.37, "u", "Remates de Almacén", importado=True) is None   # tercero: fuera
+    assert clave_de(prods, "Amazon", "SanDisk alta resistencia 64 GB") == "Amazon|microsd-64|he-64"
     # Gameplanet: titulos reales de su catalogo del 24 nov 2026 (precio de la ficha; vendedor leido del ld+json)
     casos_gp = [
         ("CONSOLA PLAYSTATION 5 DIGITAL FORTNITE FLOWERING", 10999.99, "Gameplanet", "digital"),
