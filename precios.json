@@ -1,4 +1,20 @@
 {
+ "Amazon|microsd-64|he-64": {
+  "leido": "2026-12-10 11:16",
+  "nota": "importado: ficha $692 + cargo de importacion estimado 17 % (sin leer); hasta 15 meses sin intereses con BBVA",
+  "precio": 810.07,
+  "producto": "SanDisk alta resistencia 64 GB",
+  "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
+  "vendedor": "Amazon Estados Unidos"
+ },
+ "Amazon|microsd-64|vig-64": {
+  "leido": "2026-12-10 11:16",
+  "nota": "importado: ficha $716 + cargo de importacion estimado 17 % (sin leer); hasta 15 meses sin intereses con BBVA",
+  "precio": 838.01,
+  "producto": "SanDisk videovigilancia 64 GB",
+  "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
+  "vendedor": "Amazon Estados Unidos"
+ },
  "Amazon|ps5|digital": {
   "leido": "2026-12-09 03:54",
   "nota": "hasta 15 meses sin intereses con BBVA",
