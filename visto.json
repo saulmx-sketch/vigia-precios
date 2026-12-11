@@ -16,25 +16,25 @@
    "precio": 810.07,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-10 23:12"
+   "visto": "2026-12-10 23:27"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 838.01,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-10 23:12"
+   "visto": "2026-12-10 23:27"
   },
   "Amazon|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-10 23:12"
+   "visto": "2026-12-10 23:27"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-10 23:12"
+   "visto": "2026-12-10 23:27"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -46,19 +46,19 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-10 23:12"
+   "visto": "2026-12-10 23:27"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-10 23:12"
+   "visto": "2026-12-10 23:27"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-10 23:12"
+   "visto": "2026-12-10 23:27"
   }
  },
  "cupones_cosechados": {
@@ -243,8 +243,6 @@
   }
  },
  "diag_amazon": [
-  "12-10 16:17 busqueda 200 de 2282 bytes, reintento 200 de 2282 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
-  "12-10 16:18 busqueda 200 de 2310 bytes, reintento ok; busqueda ok; busqueda ok; ficha B00V5Q1N1I ok",
   "12-10 16:32 busqueda ok",
   "12-10 16:32 busqueda ok; busqueda ok; busqueda ok",
   "12-10 16:46 busqueda ok",
@@ -302,7 +300,9 @@
   "12-10 22:58 busqueda ok; ficha B0G76569Q9 ok",
   "12-10 22:59 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B084CJ96GT ok",
   "12-10 23:13 busqueda ok; ficha B0FTP523RH ok; ficha B0G76PM4FZ ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok",
-  "12-10 23:13 busqueda ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok; ficha B07X1L86TL ok; ficha B0HKPPTV1X ok"
+  "12-10 23:13 busqueda ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok; ficha B07X1L86TL ok; ficha B0HKPPTV1X ok",
+  "12-10 23:27 busqueda 200 de 2280 bytes, reintento ok; ficha B0G75WQKTT ok; ficha B0G756CBJ1 ok",
+  "12-10 23:27 busqueda ok; busqueda ok; busqueda ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -724,7 +724,7 @@
       "vigente": null
      }
     ],
-    "leido": "2026-12-10 17:14"
+    "leido": "2026-12-10 23:27"
    },
    "BBVA": {
     "error": "",
@@ -1530,10 +1530,10 @@
       "vigente": false
      }
     ],
-    "leido": "2026-12-10 17:14"
+    "leido": "2026-12-10 23:27"
    },
    "Liverpool": {
-    "error": "respondio sin filas (antes 1): se conservan las anteriores",
+    "error": "",
     "filas": [
      {
       "banco": "PayPal",
@@ -1541,16 +1541,16 @@
       "meses": [],
       "minimo": null,
       "tipo": "bonificacion",
-      "titulo": "rest_paypal_021226.pdf",
+      "titulo": "PayPal la nocturna",
       "tope": null,
       "unidad": null,
-      "url": "https://gcp-na-assets.contentstack.com/v3/assets/blt339516d00dd80f86/bltd90e634eb5e3a954/6b10281e7052787c6ab4032d/rest_paypal_021226.pdf?branch=pro",
+      "url": "https://gcp-na-assets.contentstack.com/v3/assets/blt339516d00dd80f86/bltf3de5d1139ef731a/6b182c58caa8443590a7c5f1/rest_paypal_111226.pdf?branch=pro",
       "valor": null,
-      "vigencia": "Del 4 al 6 de diciembre de 2026",
+      "vigencia": "Del 11 al 13 de diciembre de 2026",
       "vigente": false
      }
     ],
-    "leido": "2026-12-10 17:14"
+    "leido": "2026-12-10 23:27"
    },
    "Samsung": {
     "error": "",
@@ -1740,7 +1740,7 @@
    false,
    "ps5",
    27198.0,
-   1796961672
+   1796966832
   ],
   "B0G75WQKTT": [
    12998.0,
@@ -1748,7 +1748,7 @@
    false,
    "ps5",
    12998.0,
-   1796961672
+   1796966832
   ],
   "B0G76569Q9": [
    13372.95,
