@@ -16,25 +16,25 @@
    "precio": 810.07,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-10 22:58"
+   "visto": "2026-12-10 23:12"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 838.01,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-10 22:58"
+   "visto": "2026-12-10 23:12"
   },
   "Amazon|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-10 22:58"
+   "visto": "2026-12-10 23:12"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-10 22:58"
+   "visto": "2026-12-10 23:12"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -46,19 +46,19 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-10 22:58"
+   "visto": "2026-12-10 23:12"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-10 22:58"
+   "visto": "2026-12-10 23:12"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-10 22:58"
+   "visto": "2026-12-10 23:12"
   }
  },
  "cupones_cosechados": {
@@ -243,8 +243,6 @@
   }
  },
  "diag_amazon": [
-  "12-10 16:01 busqueda ok; ficha B0G756CBJ1 ok",
-  "12-10 16:02 busqueda 200 de 2310 bytes, reintento ok; busqueda 200 de 2326 bytes, reintento ok; busqueda ok; ficha B0HMJ1GTV2 ok; ficha B0HKPPTV1X ok; ficha B07X1L86TL ok",
   "12-10 16:17 busqueda 200 de 2282 bytes, reintento 200 de 2282 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
   "12-10 16:18 busqueda 200 de 2310 bytes, reintento ok; busqueda ok; busqueda ok; ficha B00V5Q1N1I ok",
   "12-10 16:32 busqueda ok",
@@ -302,7 +300,9 @@
   "12-10 22:44 busqueda ok; ficha B0G76569Q9 ok",
   "12-10 22:45 busqueda ok; busqueda ok; busqueda ok; ficha B00V5Q1N1I ok",
   "12-10 22:58 busqueda ok; ficha B0G76569Q9 ok",
-  "12-10 22:59 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B084CJ96GT ok"
+  "12-10 22:59 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B084CJ96GT ok",
+  "12-10 23:13 busqueda ok; ficha B0FTP523RH ok; ficha B0G76PM4FZ ok; ficha B0G76YF472 ok; ficha B0G76569Q9 ok",
+  "12-10 23:13 busqueda ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok; ficha B07X1L86TL ok; ficha B0HKPPTV1X ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1660,7 +1660,7 @@
    false,
    "microsd-64",
    1968.63,
-   1796961754
+   1796965987
   ],
   "B084CJ96GT": [
    1201.27,
@@ -1716,7 +1716,7 @@
    false,
    "ps5",
    12499.0,
-   1796961672
+   1796965974
   ],
   "B0FVPMBYDJ": [
    553.5,
@@ -1751,12 +1751,12 @@
    1796961672
   ],
   "B0G76569Q9": [
-   13384.59,
+   13372.95,
    "Amazon México",
    false,
    "ps5",
-   13384.59,
-   1796965131
+   13372.95,
+   1796965974
   ],
   "B0G76PM4FZ": [
    16998.0,
@@ -1764,7 +1764,7 @@
    false,
    "ps5",
    16998.0,
-   1796961672
+   1796965974
   ],
   "B0G76R6X1Z": [
    15797.99,
@@ -1780,7 +1780,7 @@
    false,
    "ps5",
    14498.0,
-   1796961672
+   1796965974
   ],
   "B0G86XR6F3": [
    15598.0,
@@ -1848,7 +1848,7 @@
    true,
    "microsd-64",
    716.25,
-   1796961754
+   1796965987
   ],
   "B0HMJ1GTV2": [
    714.06,
@@ -1856,7 +1856,7 @@
    true,
    "microsd-64",
    714.06,
-   1796961754
+   1796965987
   ]
  },
  "vistos": {
