@@ -9,32 +9,34 @@
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
- "caida_desde": {},
+ "caida_desde": {
+  "Liverpool": "2026-12-11T10:52+00:00"
+ },
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|microsd-64|he-64": {
    "precio": 810.07,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-11 04:38"
+   "visto": "2026-12-11 04:52"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 838.01,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-11 04:38"
+   "visto": "2026-12-11 04:52"
   },
   "Amazon|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-11 04:38"
+   "visto": "2026-12-11 04:52"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-11 04:38"
+   "visto": "2026-12-11 04:52"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -46,7 +48,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-11 04:38"
+   "visto": "2026-12-11 04:52"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
@@ -58,7 +60,7 @@
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-11 04:38"
+   "visto": "2026-12-11 04:52"
   }
  },
  "cupones_cosechados": {
@@ -243,8 +245,6 @@
   }
  },
  "diag_amazon": [
-  "12-10 21:31 busqueda ok",
-  "12-10 21:31 busqueda ok; busqueda ok; busqueda ok; ficha B00V5Q1N1I ok",
   "12-10 21:45 busqueda ok",
   "12-10 21:47 busqueda 200 de 2305 bytes, reintento ok; busqueda 200 de 2326 bytes, reintento ok; busqueda 200 de 2324 bytes, reintento ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B084CJ96GT ok",
   "12-10 22:02 busqueda 200 de 2290 bytes, reintento 200 de 2289 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
@@ -302,7 +302,9 @@
   "12-11 04:24 busqueda ok",
   "12-11 04:24 busqueda ok; busqueda ok; busqueda ok",
   "12-11 04:38 busqueda 200 de 2283 bytes, reintento ok",
-  "12-11 04:38 busqueda ok; busqueda ok; busqueda ok"
+  "12-11 04:38 busqueda ok; busqueda ok; busqueda ok",
+  "12-11 04:52 busqueda ok",
+  "12-11 04:52 busqueda 200 de 2318 bytes, reintento ok; busqueda ok; busqueda ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -315,7 +317,7 @@
   "Elektra": 0,
   "Foro": 0,
   "Gameplanet": 0,
-  "Liverpool": 0,
+  "Liverpool": 1,
   "Samsung": 0,
   "Soriana": 0
  },
@@ -1637,7 +1639,9 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {},
+ "ultimo_error": {
+  "Liverpool": "Liverpool respondio 403 (811 bytes)"
+ },
  "vendedor_amazon": {
   "B00V5Q1N1I": [
    1361.56,
