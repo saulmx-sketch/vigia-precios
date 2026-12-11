@@ -10,8 +10,7 @@
  "avisado_nivel": {},
  "caida_avisada": [],
  "caida_desde": {
-  "Gameplanet": "2026-12-11T07:20+00:00",
-  "Soriana": "2026-12-11T07:20+00:00"
+  "Amazon": "2026-12-11T07:36+00:00"
  },
  "ciego_avisado": false,
  "conocidos": {
@@ -37,7 +36,7 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-11 01:20"
+   "visto": "2026-12-11 01:36"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -49,19 +48,19 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-11 01:06"
+   "visto": "2026-12-11 01:36"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-11 01:20"
+   "visto": "2026-12-11 01:36"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-11 01:06"
+   "visto": "2026-12-11 01:36"
   }
  },
  "cupones_cosechados": {
@@ -246,8 +245,6 @@
   }
  },
  "diag_amazon": [
-  "12-10 18:25 busqueda ok",
-  "12-10 18:26 busqueda ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok; ficha B07X1L86TL ok; ficha B0HKPPTV1X ok",
   "12-10 18:40 busqueda ok; ficha B0FTP523RH ok; ficha B0G76PM4FZ ok; ficha B0G76569Q9 ok",
   "12-10 18:40 busqueda ok; busqueda ok; busqueda ok",
   "12-10 18:54 busqueda ok; ficha B0G76YF472 ok; ficha B0G75WQKTT ok; ficha B0G756CBJ1 ok",
@@ -305,11 +302,13 @@
   "12-11 01:06 busqueda ok",
   "12-11 01:07 busqueda ok; busqueda ok; busqueda ok; ficha B00V5Q1N1I ok",
   "12-11 01:21 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
-  "12-11 01:22 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok"
+  "12-11 01:22 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok",
+  "12-11 01:36 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B 503 de 322 bytes",
+  "12-11 01:37 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL 503 de 322 bytes"
  ],
  "fallos": 0,
  "fallos_fuente": {
-  "Amazon": 0,
+  "Amazon": 1,
   "Amazon (microsd-64)": 0,
   "Chedraui": 0,
   "Costco": 0,
@@ -317,10 +316,10 @@
   "Cyberpuerta": 0,
   "Elektra": 0,
   "Foro": 0,
-  "Gameplanet": 1,
+  "Gameplanet": 0,
   "Liverpool": 0,
   "Samsung": 0,
-  "Soriana": 1
+  "Soriana": 0
  },
  "promos": {
   "cerradas": {
@@ -1641,8 +1640,7 @@
  },
  "sembrado": true,
  "ultimo_error": {
-  "Gameplanet": "Gameplanet respondio 403 (6677 bytes)",
-  "Soriana": "Soriana respondio 403 (15 bytes) sin el bloque ld+json ItemList"
+  "Amazon": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B0D9WTKV1B"
  },
  "vendedor_amazon": {
   "B00V5Q1N1I": [
@@ -1651,7 +1649,7 @@
    false,
    "microsd-64",
    1361.56,
-   1796973719
+   1796974614
   ],
   "B07P3D6Y5B": [
    692.37,
@@ -1659,7 +1657,7 @@
    true,
    "microsd-64",
    692.37,
-   1796973719
+   1796974614
   ],
   "B07X1L86TL": [
    1968.63,
