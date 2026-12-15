@@ -13,32 +13,35 @@
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
- "caida_desde": {},
+ "caida_desde": {
+  "Gameplanet": "2026-12-15T00:43+00:00",
+  "Soriana": "2026-12-15T00:43+00:00"
+ },
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|microsd-64|he-64": {
    "precio": 812.48,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HMJ1GTV2?th=1&psc=1",
-   "visto": "2026-12-14 18:30"
+   "visto": "2026-12-14 18:43"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 819.11,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-14 18:30"
+   "visto": "2026-12-14 18:43"
   },
   "Amazon|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-14 18:30"
+   "visto": "2026-12-14 18:43"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-14 18:30"
+   "visto": "2026-12-14 18:43"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -247,8 +250,6 @@
   }
  },
  "diag_amazon": [
-  "12-14 11:35 busqueda ok; ficha B0G75WQKTT ok",
-  "12-14 11:35 busqueda ok; busqueda ok; busqueda ok; ficha B0HKPPTV1X ok; ficha B07X1L86TL ok",
   "12-14 11:49 busqueda ok; ficha B0G76PM4FZ ok",
   "12-14 11:49 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok",
   "12-14 12:04 busqueda 200 de 2280 bytes, reintento ok",
@@ -306,7 +307,9 @@
   "12-14 18:16 busqueda ok; ficha B0G756CBJ1 ok",
   "12-14 18:16 busqueda ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok",
   "12-14 18:30 busqueda ok",
-  "12-14 18:30 busqueda ok; busqueda ok; busqueda ok"
+  "12-14 18:30 busqueda ok; busqueda ok; busqueda ok",
+  "12-14 18:43 busqueda ok; ficha B0G76PM4FZ ok",
+  "12-14 18:44 busqueda ok; busqueda ok; busqueda ok; ficha B07X1L86TL ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -319,10 +322,10 @@
   "Cyberpuerta": 0,
   "Elektra": 0,
   "Foro": 0,
-  "Gameplanet": 0,
+  "Gameplanet": 1,
   "Liverpool": 0,
   "Samsung": 0,
-  "Soriana": 0
+  "Soriana": 1
  },
  "promos": {
   "cerradas": {
@@ -1642,7 +1645,10 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {},
+ "ultimo_error": {
+  "Gameplanet": "Gameplanet respondio 403 (6675 bytes)",
+  "Soriana": "Soriana respondio 403 (15 bytes) sin el bloque ld+json ItemList"
+ },
  "vendedor_amazon": {
   "B00V5Q1N1I": [
    1361.56,
@@ -1666,7 +1672,7 @@
    false,
    "microsd-64",
    1975.15,
-   1797291202
+   1797295439
   ],
   "B084CJ96GT": [
    1220.26,
@@ -1770,7 +1776,7 @@
    false,
    "ps5",
    16908.02,
-   1797291197
+   1797295434
   ],
   "B0G76R6X1Z": [
    15598.0,
