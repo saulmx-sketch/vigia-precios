@@ -20,25 +20,25 @@
    "precio": 810.35,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HMJ1GTV2?th=1&psc=1",
-   "visto": "2026-12-15 16:50"
+   "visto": "2026-12-15 17:04"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 554.66,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0FVPMBYDJ?th=1&psc=1",
-   "visto": "2026-12-15 16:50"
+   "visto": "2026-12-15 17:04"
   },
   "Amazon|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-15 16:50"
+   "visto": "2026-12-15 17:04"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-15 16:50"
+   "visto": "2026-12-15 17:04"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -50,7 +50,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-15 16:50"
+   "visto": "2026-12-15 17:04"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
@@ -62,7 +62,7 @@
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-15 16:50"
+   "visto": "2026-12-15 17:04"
   }
  },
  "cupones_cosechados": {
@@ -247,8 +247,6 @@
   }
  },
  "diag_amazon": [
-  "12-15 09:57 busqueda ok; ficha B0G76PM4FZ ok",
-  "12-15 09:57 busqueda ok; busqueda ok; busqueda ok",
   "12-15 10:11 busqueda ok",
   "12-15 10:11 busqueda ok; busqueda ok; busqueda ok",
   "12-15 10:26 busqueda 200 de 2283 bytes, reintento ok",
@@ -306,7 +304,9 @@
   "12-15 16:36 busqueda ok",
   "12-15 16:36 busqueda 200 de 2318 bytes, reintento ok; busqueda ok; busqueda ok",
   "12-15 16:50 busqueda 200 de 2282 bytes, reintento ok",
-  "12-15 16:50 busqueda ok; busqueda ok; busqueda ok"
+  "12-15 16:50 busqueda ok; busqueda ok; busqueda ok",
+  "12-15 17:04 busqueda ok",
+  "12-15 17:05 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B084CJ96GT ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1658,7 +1658,7 @@
    true,
    "microsd-64",
    696.22,
-   1797371611
+   1797375887
   ],
   "B07X1L86TL": [
    1977.39,
@@ -1674,7 +1674,7 @@
    true,
    "microsd-64",
    1207.94,
-   1797371611
+   1797375887
   ],
   "B09SYJ9NNX": [
    7499.0,
@@ -1730,7 +1730,7 @@
    false,
    "microsd-64",
    554.66,
-   1797371611
+   1797375887
   ],
   "B0G4NPJB3K": [
    15198.0,
