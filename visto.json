@@ -20,25 +20,25 @@
    "precio": 814.58,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-16 21:53"
+   "visto": "2026-12-16 22:07"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 800.06,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-16 21:53"
+   "visto": "2026-12-16 22:07"
   },
   "Amazon|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-16 21:53"
+   "visto": "2026-12-16 22:07"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-16 21:53"
+   "visto": "2026-12-16 22:07"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -50,7 +50,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-16 21:53"
+   "visto": "2026-12-16 22:07"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
@@ -62,7 +62,7 @@
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-16 21:53"
+   "visto": "2026-12-16 22:07"
   }
  },
  "cupones_cosechados": {
@@ -247,8 +247,6 @@
   }
  },
  "diag_amazon": [
-  "12-16 14:58 busqueda ok; ficha B0FTP523RH ok; ficha B0G76PM4FZ ok; ficha B0G76YF472 ok",
-  "12-16 14:58 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B084CJ96GT ok",
   "12-16 15:12 busqueda ok; ficha B0G76569Q9 ok",
   "12-16 15:13 busqueda ok; busqueda ok; busqueda ok; ficha B0HKPPTV1X ok; ficha B07X1L86TL ok; ficha B00V5Q1N1I ok",
   "12-16 15:27 busqueda 200 de 2288 bytes, reintento ok",
@@ -306,7 +304,9 @@
   "12-16 21:38 busqueda ok; ficha B0G756CBJ1 ok",
   "12-16 21:39 busqueda 200 de 2312 bytes, reintento ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok",
   "12-16 21:53 busqueda ok",
-  "12-16 21:53 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok; ficha B07X1L86TL ok"
+  "12-16 21:53 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok; ficha B07X1L86TL ok",
+  "12-16 22:09 busqueda 200 de 2283 bytes, reintento 200 de 2283 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
+  "12-16 22:09 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1698,7 +1698,7 @@
    false,
    "ps5",
    17161.93,
-   1797437553
+   1797480462
   ],
   "B0F6968Y5G": [
    18750.0,
@@ -1709,12 +1709,12 @@
    1796214785
   ],
   "B0FTNL3B9F": [
-   16199.0,
+   14699.0,
    "Amazon México",
    false,
    "ps5",
-   16199.0,
-   1797437553
+   14699.0,
+   1797480462
   ],
   "B0FTP523RH": [
    12499.0,
@@ -1722,23 +1722,23 @@
    false,
    "ps5",
    12499.0,
-   1797476180
+   1797480462
   ],
   "B0FVPMBYDJ": [
-   690.0,
-   "AV Systemas y Soluciones",
+   649.0,
+   "XtremeTecPC",
    false,
    "microsd-64",
-   690.0,
-   1797479611
+   649.0,
+   1797480543
   ],
   "B0G4NPJB3K": [
-   16683.49,
+   15183.49,
    "Amazon México",
    false,
    "ps5",
-   16683.49,
-   1797437553
+   15183.49,
+   1797480462
   ],
   "B0G756CBJ1": [
    27198.0,
@@ -1746,7 +1746,7 @@
    false,
    "ps5",
    27198.0,
-   1797478734
+   1797480462
   ],
   "B0G75WQKTT": [
    12998.0,
@@ -1762,7 +1762,7 @@
    false,
    "ps5",
    12983.49,
-   1797477027
+   1797480462
   ],
   "B0G76PM4FZ": [
    16908.02,
@@ -1770,15 +1770,15 @@
    false,
    "ps5",
    16908.02,
-   1797476180
+   1797480462
   ],
   "B0G76R6X1Z": [
-   17098.0,
+   15678.0,
    "Amazon México",
    false,
    "ps5",
-   17098.0,
-   1797437553
+   15678.0,
+   1797480462
   ],
   "B0G76YF472": [
    14498.0,
@@ -1786,23 +1786,23 @@
    false,
    "ps5",
    14498.0,
-   1797476180
+   1797480462
   ],
   "B0G86XR6F3": [
-   17071.66,
+   15571.66,
    "Amazon México",
    false,
    "ps5",
-   17071.66,
-   1797437553
+   15571.66,
+   1797480462
   ],
   "B0GH2GJD6J": [
-   18817.49,
+   17317.49,
    "Amazon México",
    false,
    "ps5",
-   18817.49,
-   1797437553
+   17317.49,
+   1797480462
   ],
   "B0H76XJTG2": [
    37961.23,
