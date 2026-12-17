@@ -20,25 +20,25 @@
    "precio": 810.82,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HMJ1GTV2?th=1&psc=1",
-   "visto": "2026-12-16 18:34"
+   "visto": "2026-12-16 18:48"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 800.06,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-16 18:34"
+   "visto": "2026-12-16 18:48"
   },
   "Amazon|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-16 18:34"
+   "visto": "2026-12-16 18:48"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-16 18:34"
+   "visto": "2026-12-16 18:48"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -50,7 +50,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-16 18:34"
+   "visto": "2026-12-16 18:48"
   },
   "Liverpool|ps5|digital": {
    "precio": 12499.0,
@@ -62,7 +62,7 @@
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-16 18:34"
+   "visto": "2026-12-16 18:48"
   }
  },
  "cupones_cosechados": {
@@ -247,8 +247,6 @@
   }
  },
  "diag_amazon": [
-  "12-16 11:39 busqueda ok; ficha B0G76569Q9 ok",
-  "12-16 11:39 busqueda ok; busqueda ok; busqueda ok",
   "12-16 11:54 busqueda 200 de 2288 bytes, reintento ok; ficha B0G756CBJ1 ok",
   "12-16 11:54 busqueda ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok",
   "12-16 12:07 busqueda ok",
@@ -306,7 +304,9 @@
   "12-16 18:20 busqueda ok",
   "12-16 18:20 busqueda ok; busqueda ok; busqueda ok",
   "12-16 18:34 busqueda ok; ficha B0FTP523RH ok; ficha B0G76YF472 ok; ficha B0G76PM4FZ ok",
-  "12-16 18:34 busqueda ok; busqueda ok; busqueda ok"
+  "12-16 18:34 busqueda ok; busqueda ok; busqueda ok",
+  "12-16 18:48 busqueda ok; ficha B0G76569Q9 ok",
+  "12-16 18:48 busqueda ok; busqueda ok; busqueda ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1762,7 +1762,7 @@
    false,
    "ps5",
    12983.49,
-   1797464251
+   1797468526
   ],
   "B0G76PM4FZ": [
    16908.02,
