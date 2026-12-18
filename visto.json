@@ -20,25 +20,25 @@
    "precio": 814.58,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-18 02:46"
+   "visto": "2026-12-18 03:02"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 561.5,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0FVPMBYDJ?th=1&psc=1",
-   "visto": "2026-12-18 02:46"
+   "visto": "2026-12-18 03:02"
   },
   "Amazon|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-18 02:46"
+   "visto": "2026-12-18 03:02"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-18 02:46"
+   "visto": "2026-12-18 03:02"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -50,7 +50,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-18 02:46"
+   "visto": "2026-12-18 03:02"
   },
   "Liverpool|ps5|digital": {
    "precio": 13799.0,
@@ -62,7 +62,7 @@
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-18 02:46"
+   "visto": "2026-12-18 03:02"
   }
  },
  "cupones_cosechados": {
@@ -247,8 +247,6 @@
   }
  },
  "diag_amazon": [
-  "12-17 19:38 busqueda ok",
-  "12-17 19:39 busqueda 503 de 1669 bytes, reintento ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I 200 de 315160 bytes",
   "12-17 19:53 busqueda ok",
   "12-17 19:53 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok",
   "12-17 20:07 busqueda ok",
@@ -306,7 +304,9 @@
   "12-18 02:30 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
   "12-18 02:32 busqueda 503 de 1669 bytes, reintento ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok",
   "12-18 02:47 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
-  "12-18 02:48 busqueda 200 de 2312 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok"
+  "12-18 02:48 busqueda 200 de 2312 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok",
+  "12-18 03:03 busqueda 200 de 2283 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
+  "12-18 03:04 busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -730,7 +730,7 @@
       "vigente": null
      }
     ],
-    "leido": "2026-12-17 20:50"
+    "leido": "2026-12-18 03:02"
    },
    "BBVA": {
     "error": "",
@@ -1536,10 +1536,10 @@
       "vigente": false
      }
     ],
-    "leido": "2026-12-17 20:50"
+    "leido": "2026-12-18 03:02"
    },
    "Liverpool": {
-    "error": "respondio sin filas (antes 1): se conservan las anteriores",
+    "error": "",
     "filas": [
      {
       "banco": "PayPal",
@@ -1547,16 +1547,16 @@
       "meses": [],
       "minimo": null,
       "tipo": "bonificacion",
-      "titulo": "PayPal la nocturna",
+      "titulo": "PayPal",
       "tope": null,
       "unidad": null,
-      "url": "https://gcp-na-assets.contentstack.com/v3/assets/blt339516d00dd80f86/bltf3de5d1139ef731a/6b182c58caa8443590a7c5f1/rest_paypal_111226.pdf?branch=pro",
+      "url": "https://gcp-na-assets.contentstack.com/v3/assets/blt339516d00dd80f86/bltd96f530314406630/6b242a3bb237a720ac25623b/rest_paypal_181226.pdf?branch=pro",
       "valor": null,
-      "vigencia": "Del 11 al 13 de diciembre de 2026",
-      "vigente": false
+      "vigencia": "Del 18 al 21 de diciembre de 2026",
+      "vigente": true
      }
     ],
-    "leido": "2026-12-17 20:50"
+    "leido": "2026-12-18 03:02"
    },
    "Samsung": {
     "error": "",
@@ -1650,7 +1650,7 @@
    false,
    "microsd-64",
    1361.56,
-   1797583641
+   1797584601
   ],
   "B07P3D6Y5B": [
    696.22,
@@ -1658,7 +1658,7 @@
    true,
    "microsd-64",
    696.22,
-   1797583641
+   1797584601
   ],
   "B07X1L86TL": [
    1967.52,
@@ -1666,7 +1666,7 @@
    false,
    "microsd-64",
    1967.52,
-   1797583641
+   1797584601
   ],
   "B084CJ96GT": [
    1207.94,
@@ -1674,7 +1674,7 @@
    true,
    "microsd-64",
    1207.94,
-   1797583641
+   1797584601
   ],
   "B08PVY6K5T": [
    2397.56,
@@ -1682,7 +1682,7 @@
    false,
    "microsd-64",
    2397.56,
-   1797583641
+   1797584601
   ],
   "B09SYJ9NNX": [
    7499.0,
@@ -1706,7 +1706,7 @@
    false,
    "ps5",
    17161.93,
-   1797583572
+   1797584534
   ],
   "B0F6968Y5G": [
    18750.0,
@@ -1722,7 +1722,7 @@
    false,
    "ps5",
    16199.0,
-   1797583572
+   1797584534
   ],
   "B0FTP523RH": [
    12499.0,
@@ -1730,7 +1730,7 @@
    false,
    "ps5",
    12499.0,
-   1797583572
+   1797584534
   ],
   "B0FVPMBYDJ": [
    561.5,
@@ -1738,7 +1738,7 @@
    false,
    "microsd-64",
    561.5,
-   1797583641
+   1797584601
   ],
   "B0G4NPJB3K": [
    16683.49,
@@ -1746,7 +1746,7 @@
    false,
    "ps5",
    16683.49,
-   1797583572
+   1797584534
   ],
   "B0G756CBJ1": [
    28698.0,
@@ -1754,7 +1754,7 @@
    false,
    "ps5",
    28698.0,
-   1797583572
+   1797584534
   ],
   "B0G75WQKTT": [
    12998.0,
@@ -1770,7 +1770,7 @@
    false,
    "ps5",
    12983.49,
-   1797583572
+   1797584534
   ],
   "B0G76PM4FZ": [
    16599.39,
@@ -1778,7 +1778,7 @@
    false,
    "ps5",
    16599.39,
-   1797583572
+   1797584534
   ],
   "B0G76R6X1Z": [
    17178.0,
@@ -1786,7 +1786,7 @@
    false,
    "ps5",
    17178.0,
-   1797583572
+   1797584534
   ],
   "B0G76YF472": [
    14498.0,
@@ -1794,7 +1794,7 @@
    false,
    "ps5",
    14498.0,
-   1797583572
+   1797584534
   ],
   "B0G86XR6F3": [
    17008.1,
@@ -1802,7 +1802,7 @@
    false,
    "ps5",
    17008.1,
-   1797583572
+   1797584534
   ],
   "B0GH2GJD6J": [
    18817.49,
@@ -1810,7 +1810,7 @@
    false,
    "ps5",
    18817.49,
-   1797583572
+   1797584534
   ],
   "B0H76XJTG2": [
    37961.23,
@@ -1862,7 +1862,7 @@
    true,
    "microsd-64",
    683.41,
-   1797583641
+   1797584601
   ],
   "B0HMJ1GTV2": [
    697.82,
@@ -1870,7 +1870,7 @@
    true,
    "microsd-64",
    697.82,
-   1797583641
+   1797584601
   ]
  },
  "vistos": {
