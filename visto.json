@@ -20,35 +20,32 @@
   ]
  },
  "caida_avisada": [],
- "caida_desde": {
-  "Gameplanet": "2026-12-18T04:45+00:00",
-  "Soriana": "2026-12-18T04:45+00:00"
- },
+ "caida_desde": {},
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|microsd-64|he-64": {
    "precio": 730.28,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-17 22:45"
+   "visto": "2026-12-17 22:59"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 561.5,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0FVPMBYDJ?th=1&psc=1",
-   "visto": "2026-12-17 22:45"
+   "visto": "2026-12-17 22:59"
   },
   "Amazon|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-17 22:45"
+   "visto": "2026-12-17 22:59"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-17 22:45"
+   "visto": "2026-12-17 22:59"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -60,7 +57,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-17 22:30"
+   "visto": "2026-12-17 22:59"
   },
   "Liverpool|ps5|digital": {
    "precio": 13799.0,
@@ -72,7 +69,7 @@
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-17 22:30"
+   "visto": "2026-12-17 22:59"
   }
  },
  "cupones_cosechados": {
@@ -257,8 +254,6 @@
   }
  },
  "diag_amazon": [
-  "12-17 15:33 busqueda ok",
-  "12-17 15:33 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B08PVY6K5T ok",
   "12-17 15:47 busqueda ok",
   "12-17 15:47 busqueda ok; busqueda ok; busqueda ok",
   "12-17 16:01 busqueda ok; ficha B0FTP523RH ok; ficha B0G76PM4FZ ok; ficha B0G76YF472 ok",
@@ -316,7 +311,9 @@
   "12-17 22:30 busqueda ok",
   "12-17 22:31 busqueda ok; busqueda ok; busqueda ok",
   "12-17 22:45 busqueda ok",
-  "12-17 22:45 busqueda ok; busqueda ok; busqueda ok"
+  "12-17 22:45 busqueda ok; busqueda ok; busqueda ok",
+  "12-17 22:59 busqueda ok; ficha B0FTP523RH ok; ficha B0G76PM4FZ ok; ficha B0G76569Q9 ok",
+  "12-17 22:59 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok; ficha B084CJ96GT ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -329,10 +326,10 @@
   "Cyberpuerta": 0,
   "Elektra": 0,
   "Foro": 0,
-  "Gameplanet": 1,
+  "Gameplanet": 0,
   "Liverpool": 0,
   "Samsung": 0,
-  "Soriana": 1
+  "Soriana": 0
  },
  "promos": {
   "cerradas": {
@@ -1652,10 +1649,7 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {
-  "Gameplanet": "Gameplanet respondio 403 (6677 bytes)",
-  "Soriana": "Soriana respondio 403 (15 bytes) sin el bloque ld+json ItemList"
- },
+ "ultimo_error": {},
  "vendedor_amazon": {
   "B00V5Q1N1I": [
    1361.56,
@@ -1683,11 +1677,11 @@
   ],
   "B084CJ96GT": [
    1207.94,
-   "VIOFO LTD y enviado desde un centro de logística de Amazon.",
+   "Amazon Estados Unidos",
    true,
    "microsd-64",
    1207.94,
-   1797565673
+   1797569952
   ],
   "B08PVY6K5T": [
    2397.56,
@@ -1743,7 +1737,7 @@
    false,
    "ps5",
    12499.0,
-   1797565663
+   1797569943
   ],
   "B0FVPMBYDJ": [
    561.5,
@@ -1751,7 +1745,7 @@
    false,
    "microsd-64",
    561.5,
-   1797565673
+   1797569952
   ],
   "B0G4NPJB3K": [
    16683.49,
@@ -1783,7 +1777,7 @@
    false,
    "ps5",
    12983.49,
-   1797565663
+   1797569943
   ],
   "B0G76PM4FZ": [
    16599.39,
@@ -1791,7 +1785,7 @@
    false,
    "ps5",
    16599.39,
-   1797565663
+   1797569943
   ],
   "B0G76R6X1Z": [
    17178.0,
@@ -1883,7 +1877,7 @@
    true,
    "microsd-64",
    697.82,
-   1797565673
+   1797569952
   ]
  },
  "vistos": {
