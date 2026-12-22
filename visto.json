@@ -17,34 +17,32 @@
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
- "caida_desde": {
-  "Amazon": "2026-12-22T05:25+00:00"
- },
+ "caida_desde": {},
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|microsd-64|he-64": {
    "precio": 827.19,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-21 23:10"
+   "visto": "2026-12-21 23:39"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 814.82,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-21 23:10"
+   "visto": "2026-12-21 23:39"
   },
   "Amazon|ps5|digital": {
    "precio": 12999.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-21 23:10"
+   "visto": "2026-12-21 23:39"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-21 23:25"
+   "visto": "2026-12-21 23:39"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -56,7 +54,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-21 23:25"
+   "visto": "2026-12-21 23:39"
   },
   "Liverpool|ps5|digital": {
    "precio": 11599.0,
@@ -253,8 +251,6 @@
   }
  },
  "diag_amazon": [
-  "12-21 16:32 busqueda ok",
-  "12-21 16:32 busqueda ok; busqueda ok; busqueda ok",
   "12-21 16:46 busqueda ok",
   "12-21 16:46 busqueda ok; busqueda ok; busqueda ok",
   "12-21 17:00 busqueda ok",
@@ -312,11 +308,13 @@
   "12-21 23:11 busqueda ok; ficha B0FTP523RH ok; ficha B09SYJ9NNX ok; ficha B0G76569Q9 ok",
   "12-21 23:11 busqueda ok; busqueda ok; busqueda ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok",
   "12-21 23:25 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX 503 de 322 bytes",
-  "12-21 23:26 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B 503 de 322 bytes"
+  "12-21 23:26 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B 503 de 322 bytes",
+  "12-21 23:40 busqueda ok; ficha B0G76YF472 ok; ficha B0G76PM4FZ ok; ficha B0G756CBJ1 ok",
+  "12-21 23:40 busqueda 200 de 2310 bytes, reintento ok; busqueda ok; busqueda ok; ficha B07X1L86TL ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
-  "Amazon": 1,
+  "Amazon": 0,
   "Amazon (microsd-64)": 0,
   "Amazon (ps5)": 0,
   "Chedraui": 0,
@@ -1648,9 +1646,7 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {
-  "Amazon": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B09SYJ9NNX"
- },
+ "ultimo_error": {},
  "vendedor_amazon": {
   "B00V5Q1N1I": [
    1361.56,
@@ -1674,7 +1670,7 @@
    false,
    "microsd-64",
    2040.67,
-   1797913734
+   1797918002
   ],
   "B084CJ96GT": [
    1226.64,
@@ -1762,7 +1758,7 @@
    false,
    "ps5",
    28562.04,
-   1797911956
+   1797917993
   ],
   "B0G75WQKTT": [
    12998.0,
@@ -1786,7 +1782,7 @@
    false,
    "ps5",
    18498.0,
-   1797911956
+   1797917993
   ],
   "B0G76R6X1Z": [
    16542.04,
@@ -1802,7 +1798,7 @@
    false,
    "ps5",
    15198.0,
-   1797911956
+   1797917993
   ],
   "B0G86XR6F3": [
    16462.04,
