@@ -7,11 +7,13 @@
   "Liverpool|ps5|digital": {
    "desde": "desde 2026-12-18 11:31",
    "precio": 11599.0
+  },
+  "Soriana|ps5|digital": {
+   "desde": "desde 2026-12-22 11:48",
+   "precio": 12490.0
   }
  },
- "ausente": {
-  "Soriana|ps5|digital": 3
- },
+ "ausente": {},
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
@@ -22,25 +24,25 @@
    "precio": 827.19,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-22 12:31"
+   "visto": "2026-12-22 12:46"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 815.54,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-22 12:31"
+   "visto": "2026-12-22 12:46"
   },
   "Amazon|ps5|digital": {
    "precio": 12592.74,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-22 12:31"
+   "visto": "2026-12-22 12:46"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-22 12:31"
+   "visto": "2026-12-22 12:46"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -52,7 +54,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-22 12:31"
+   "visto": "2026-12-22 12:46"
   },
   "Liverpool|ps5|digital": {
    "precio": 11599.0,
@@ -249,8 +251,6 @@
   }
  },
  "diag_amazon": [
-  "12-22 05:38 busqueda ok",
-  "12-22 05:38 busqueda 200 de 2313 bytes, reintento ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok",
   "12-22 05:52 busqueda ok",
   "12-22 05:52 busqueda ok; busqueda ok; busqueda ok",
   "12-22 06:06 busqueda ok; ficha B0FTP523RH ok; ficha B09SYJ9NNX ok; ficha B0G76569Q9 ok",
@@ -308,7 +308,9 @@
   "12-22 12:17 busqueda ok",
   "12-22 12:17 busqueda ok; busqueda ok; busqueda ok",
   "12-22 12:31 busqueda ok; ficha B0FTP523RH ok; ficha B0G76569Q9 ok; ficha B0G76YF472 ok",
-  "12-22 12:32 busqueda 200 de 2312 bytes, reintento ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok; ficha B00V5Q1N1I ok"
+  "12-22 12:32 busqueda 200 de 2312 bytes, reintento ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok; ficha B00V5Q1N1I ok",
+  "12-22 12:46 busqueda ok",
+  "12-22 12:46 busqueda ok; busqueda ok; busqueda ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
