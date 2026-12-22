@@ -10,7 +10,7 @@
   }
  },
  "ausente": {
-  "Soriana|ps5|digital": 1
+  "Soriana|ps5|digital": 2
  },
  "avisado": {},
  "avisado_nivel": {},
@@ -22,25 +22,25 @@
    "precio": 827.19,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-22 12:02"
+   "visto": "2026-12-22 12:17"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 815.54,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-22 12:02"
+   "visto": "2026-12-22 12:17"
   },
   "Amazon|ps5|digital": {
    "precio": 12592.74,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-22 12:02"
+   "visto": "2026-12-22 12:17"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-22 12:02"
+   "visto": "2026-12-22 12:17"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -52,7 +52,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-22 12:02"
+   "visto": "2026-12-22 12:17"
   },
   "Liverpool|ps5|digital": {
    "precio": 11599.0,
@@ -249,8 +249,6 @@
   }
  },
  "diag_amazon": [
-  "12-22 05:08 busqueda ok",
-  "12-22 05:08 busqueda 200 de 2312 bytes, reintento ok; busqueda ok; busqueda ok",
   "12-22 05:23 busqueda 200 de 2288 bytes, reintento ok",
   "12-22 05:23 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok",
   "12-22 05:38 busqueda ok",
@@ -308,7 +306,9 @@
   "12-22 11:48 busqueda ok",
   "12-22 11:48 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok",
   "12-22 12:03 busqueda 200 de 2283 bytes, reintento ok",
-  "12-22 12:03 busqueda ok; busqueda ok; busqueda ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok"
+  "12-22 12:03 busqueda ok; busqueda ok; busqueda ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok",
+  "12-22 12:17 busqueda ok",
+  "12-22 12:17 busqueda ok; busqueda ok; busqueda ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
