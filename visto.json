@@ -13,7 +13,9 @@
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
- "caida_desde": {},
+ "caida_desde": {
+  "Amazon": "2026-12-22T06:51+00:00"
+ },
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|microsd-64|he-64": {
@@ -38,7 +40,7 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-22 00:37"
+   "visto": "2026-12-22 00:51"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -50,7 +52,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-22 00:37"
+   "visto": "2026-12-22 00:51"
   },
   "Liverpool|ps5|digital": {
    "precio": 11599.0,
@@ -62,7 +64,7 @@
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-22 00:37"
+   "visto": "2026-12-22 00:51"
   }
  },
  "cupones_cosechados": {
@@ -247,8 +249,6 @@
   }
  },
  "diag_amazon": [
-  "12-21 17:43 busqueda ok",
-  "12-21 17:43 busqueda ok; busqueda ok; busqueda ok",
   "12-21 17:57 busqueda ok; ficha B0HFP4SF5S ok",
   "12-21 17:57 busqueda ok; busqueda ok; busqueda ok; ficha B00V5Q1N1I ok",
   "12-21 18:11 busqueda ok",
@@ -306,11 +306,13 @@
   "12-22 00:23 busqueda ok",
   "12-22 00:24 busqueda ok; busqueda ok; busqueda ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok",
   "12-22 00:37 busqueda ok",
-  "12-22 00:37 busqueda ok; busqueda ok; busqueda ok"
+  "12-22 00:37 busqueda ok; busqueda ok; busqueda ok",
+  "12-22 00:52 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX 503 de 322 bytes",
+  "12-22 00:53 busqueda 503 de 1669 bytes, reintento ok; busqueda 503 de 1669 bytes, reintento ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I 503 de 322 bytes"
  ],
  "fallos": 0,
  "fallos_fuente": {
-  "Amazon": 0,
+  "Amazon": 1,
   "Amazon (microsd-64)": 0,
   "Amazon (ps5)": 0,
   "Chedraui": 0,
@@ -1642,7 +1644,9 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {},
+ "ultimo_error": {
+  "Amazon": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B09SYJ9NNX"
+ },
  "vendedor_amazon": {
   "B00V5Q1N1I": [
    1361.56,
