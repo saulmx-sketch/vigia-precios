@@ -24,25 +24,25 @@
    "precio": 827.19,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-22 21:52"
+   "visto": "2026-12-22 22:06"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 815.54,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-22 21:52"
+   "visto": "2026-12-22 22:06"
   },
   "Amazon|ps5|digital": {
    "precio": 12592.74,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-22 21:52"
+   "visto": "2026-12-22 22:06"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-22 21:52"
+   "visto": "2026-12-22 22:06"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -54,7 +54,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-22 21:52"
+   "visto": "2026-12-22 22:06"
   },
   "Liverpool|ps5|digital": {
    "precio": 11599.0,
@@ -251,8 +251,6 @@
   }
  },
  "diag_amazon": [
-  "12-22 14:56 busqueda 200 de 2282 bytes, reintento ok; ficha B0G76569Q9 ok; ficha B0G76YF472 ok",
-  "12-22 14:57 busqueda ok; busqueda ok; busqueda ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok; ficha B00V5Q1N1I ok",
   "12-22 15:11 busqueda ok; ficha B0FTP523RH 200 de 324290 bytes",
   "12-22 15:11 busqueda ok; busqueda ok; busqueda ok",
   "12-22 15:25 busqueda ok; ficha B0FTP523RH ok; ficha B0G76PM4FZ ok; ficha B0G756CBJ1 ok",
@@ -310,7 +308,9 @@
   "12-22 21:38 busqueda ok; ficha B0G756CBJ1 ok",
   "12-22 21:38 busqueda ok; busqueda ok; busqueda ok",
   "12-22 21:52 busqueda ok",
-  "12-22 21:52 busqueda ok; busqueda ok; busqueda ok"
+  "12-22 21:52 busqueda ok; busqueda ok; busqueda ok",
+  "12-22 22:06 busqueda ok",
+  "12-22 22:06 busqueda ok; busqueda ok; busqueda ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
