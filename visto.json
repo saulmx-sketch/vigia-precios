@@ -24,25 +24,25 @@
    "precio": 827.19,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-22 23:31"
+   "visto": "2026-12-22 23:45"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 815.54,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-22 23:31"
+   "visto": "2026-12-22 23:45"
   },
   "Amazon|ps5|digital": {
    "precio": 12592.74,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-22 23:31"
+   "visto": "2026-12-22 23:45"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-22 23:31"
+   "visto": "2026-12-22 23:45"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -54,7 +54,7 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-22 23:31"
+   "visto": "2026-12-22 23:45"
   },
   "Liverpool|ps5|digital": {
    "precio": 11599.0,
@@ -251,8 +251,6 @@
   }
  },
  "diag_amazon": [
-  "12-22 16:37 busqueda ok",
-  "12-22 16:37 busqueda ok; busqueda ok; busqueda ok",
   "12-22 16:51 busqueda ok",
   "12-22 16:51 busqueda ok; busqueda ok; busqueda ok",
   "12-22 17:05 busqueda ok",
@@ -310,7 +308,9 @@
   "12-22 23:17 busqueda ok",
   "12-22 23:17 busqueda ok; busqueda ok; busqueda ok",
   "12-22 23:31 busqueda ok; ficha B0FTP523RH ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok",
-  "12-22 23:31 busqueda ok; busqueda ok; busqueda ok"
+  "12-22 23:31 busqueda ok; busqueda ok; busqueda ok",
+  "12-22 23:45 busqueda ok; ficha B0G76YF472 ok",
+  "12-22 23:45 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -734,7 +734,7 @@
       "vigente": null
      }
     ],
-    "leido": "2026-12-22 17:33"
+    "leido": "2026-12-22 23:45"
    },
    "BBVA": {
     "error": "",
@@ -1540,7 +1540,7 @@
       "vigente": false
      }
     ],
-    "leido": "2026-12-22 17:33"
+    "leido": "2026-12-22 23:45"
    },
    "Liverpool": {
     "error": "",
@@ -1560,7 +1560,7 @@
       "vigente": false
      }
     ],
-    "leido": "2026-12-22 17:33"
+    "leido": "2026-12-22 23:45"
    },
    "Samsung": {
     "error": "",
@@ -1662,7 +1662,7 @@
    true,
    "microsd-64",
    707.0,
-   1798000513
+   1798004718
   ],
   "B07X1L86TL": [
    1977.2,
@@ -1742,7 +1742,7 @@
    false,
    "microsd-64",
    553.5,
-   1798000513
+   1798004718
   ],
   "B0G4NPJB3K": [
    15098.5,
@@ -1798,7 +1798,7 @@
    false,
    "ps5",
    14791.74,
-   1798000508
+   1798004714
   ],
   "B0G86XR6F3": [
    15498.0,
@@ -1874,7 +1874,7 @@
    true,
    "microsd-64",
    708.62,
-   1798000513
+   1798004718
   ]
  },
  "vistos": {
