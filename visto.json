@@ -4,10 +4,6 @@
    "desde": "desde 2026-12-04 10:01",
    "precio": 16729.0
   },
-  "Liverpool|ps5|digital": {
-   "desde": "desde 2026-12-18 11:31",
-   "precio": 11599.0
-  },
   "Soriana|ps5|digital": {
    "desde": "desde 2026-12-23 06:17",
    "precio": 12490.0
@@ -24,25 +20,25 @@
    "precio": 827.19,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-23 12:46"
+   "visto": "2026-12-23 13:00"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 782.25,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-23 12:46"
+   "visto": "2026-12-23 13:00"
   },
   "Amazon|ps5|digital": {
    "precio": 12592.74,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-23 12:46"
+   "visto": "2026-12-23 13:00"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-23 12:46"
+   "visto": "2026-12-23 13:00"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 16729.0,
@@ -54,13 +50,13 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-23 12:46"
+   "visto": "2026-12-23 13:00"
   },
   "Liverpool|ps5|digital": {
-   "precio": 11599.0,
+   "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
-   "url": "https://www.liverpool.com.mx/tienda/pdp/p/1180626294?skuId=1180626294",
-   "visto": "2026-12-18 11:31"
+   "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
+   "visto": "2026-12-23 13:00"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -251,8 +247,6 @@
   }
  },
  "diag_amazon": [
-  "12-23 05:49 busqueda ok; ficha B0G756CBJ1 ok",
-  "12-23 05:49 busqueda ok; busqueda ok; busqueda ok",
   "12-23 06:03 busqueda ok; ficha B0G76YF472 ok",
   "12-23 06:03 busqueda ok; busqueda ok; busqueda ok",
   "12-23 06:17 busqueda ok",
@@ -310,7 +304,9 @@
   "12-23 12:31 busqueda ok",
   "12-23 12:31 busqueda ok; busqueda ok; busqueda ok; ficha B00V5Q1N1I ok",
   "12-23 12:46 busqueda ok; ficha B0FTP523RH ok; ficha B0G76569Q9 ok; ficha B0G76YF472 ok",
-  "12-23 12:46 busqueda ok; busqueda ok; busqueda ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok"
+  "12-23 12:46 busqueda ok; busqueda ok; busqueda ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok",
+  "12-23 13:00 busqueda ok; ficha B0G76PM4FZ ok; ficha B0G756CBJ1 ok",
+  "12-23 13:00 busqueda 200 de 2318 bytes, reintento ok; busqueda ok; busqueda ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1758,7 +1754,7 @@
    false,
    "ps5",
    28791.74,
-   1798047263
+   1798052415
   ],
   "B0G75WQKTT": [
    12998.0,
@@ -1782,7 +1778,7 @@
    false,
    "ps5",
    18091.74,
-   1798047263
+   1798052415
   ],
   "B0G76R6X1Z": [
    17178.0,
