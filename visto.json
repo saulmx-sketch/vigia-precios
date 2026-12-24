@@ -1,45 +1,44 @@
 {
  "agotados": {},
  "ausente": {
-  "Gameplanet|ps5|digital": 2
+  "Gameplanet|ps5|digital": 3,
+  "Soriana|ps5|digital": 1
  },
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
- "caida_desde": {
-  "Amazon (microsd-64)": "2026-12-24T06:42+00:00"
- },
+ "caida_desde": {},
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|microsd-64|he-64": {
    "precio": 827.19,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-24 00:28"
+   "visto": "2026-12-24 00:57"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 782.25,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-24 00:28"
+   "visto": "2026-12-24 00:57"
   },
   "Amazon|ps5|digital": {
    "precio": 12592.74,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-24 00:42"
+   "visto": "2026-12-24 00:57"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-24 00:42"
+   "visto": "2026-12-24 00:57"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 15809.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-24 00:42"
+   "visto": "2026-12-24 00:57"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
@@ -51,7 +50,7 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-24 00:42"
+   "visto": "2026-12-24 00:57"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -242,8 +241,6 @@
   }
  },
  "diag_amazon": [
-  "12-23 17:47 busqueda ok; ficha B0G76PM4FZ ok; ficha B0G756CBJ1 ok",
-  "12-23 17:47 busqueda ok; busqueda ok; busqueda ok",
   "12-23 18:01 busqueda ok",
   "12-23 18:01 busqueda ok; busqueda ok; busqueda ok",
   "12-23 18:15 busqueda ok",
@@ -301,12 +298,14 @@
   "12-24 00:28 busqueda ok; ficha B0G75WQKTT ok; ficha B0G756CBJ1 ok",
   "12-24 00:28 busqueda ok; busqueda ok; busqueda ok",
   "12-24 00:43 busqueda 503 de 1669 bytes, reintento ok; ficha B0FTP523RH ok; ficha B0G76569Q9 503 de 322 bytes; ficha B0G76YF472 503 de 322 bytes",
-  "12-24 00:43 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL 503 de 322 bytes"
+  "12-24 00:43 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL 503 de 322 bytes",
+  "12-24 00:57 busqueda ok; ficha B0G76PM4FZ ok; ficha B0G76569Q9 ok; ficha B0G76YF472 ok",
+  "12-24 00:58 busqueda 200 de 2310 bytes, reintento ok; busqueda ok; busqueda ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
   "Amazon": 0,
-  "Amazon (microsd-64)": 1,
+  "Amazon (microsd-64)": 0,
   "Amazon (ps5)": 0,
   "Chedraui": 0,
   "Costco": 0,
@@ -1637,9 +1636,7 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {
-  "Amazon (microsd-64)": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B07X1L86TL"
- },
+ "ultimo_error": {},
  "vendedor_amazon": {
   "B00V5Q1N1I": [
    1396.3,
@@ -1671,7 +1668,7 @@
    true,
    "microsd-64",
    1226.64,
-   1798090314
+   1798095477
   ],
   "B08PVY6K5T": [
    2410.5,
@@ -1767,7 +1764,7 @@
    false,
    "ps5",
    13092.24,
-   1798090279
+   1798095467
   ],
   "B0G76PM4FZ": [
    18091.74,
@@ -1775,7 +1772,7 @@
    false,
    "ps5",
    18091.74,
-   1798091160
+   1798095467
   ],
   "B0G76R6X1Z": [
    17178.0,
@@ -1791,7 +1788,7 @@
    false,
    "ps5",
    14791.74,
-   1798090279
+   1798095467
   ],
   "B0G86XR6F3": [
    17098.0,
@@ -1859,7 +1856,7 @@
    true,
    "microsd-64",
    668.59,
-   1798090314
+   1798095477
   ],
   "B0HMJ1GTV2": [
    712.49,
