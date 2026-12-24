@@ -16,31 +16,31 @@
    "precio": 827.19,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-24 01:54"
+   "visto": "2026-12-24 02:09"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 782.25,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-24 01:54"
+   "visto": "2026-12-24 02:09"
   },
   "Amazon|ps5|digital": {
    "precio": 12592.74,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-24 01:54"
+   "visto": "2026-12-24 02:09"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-24 01:54"
+   "visto": "2026-12-24 02:09"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 15809.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-24 01:54"
+   "visto": "2026-12-24 02:09"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
@@ -52,13 +52,13 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-24 01:54"
+   "visto": "2026-12-24 02:09"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-24 01:54"
+   "visto": "2026-12-24 02:09"
   }
  },
  "cupones_cosechados": {
@@ -243,8 +243,6 @@
   }
  },
  "diag_amazon": [
-  "12-23 18:59 busqueda ok; ficha B0G76PM4FZ ok; ficha B0G756CBJ1 ok",
-  "12-23 18:59 busqueda ok; busqueda ok; busqueda ok",
   "12-23 19:13 busqueda ok",
   "12-23 19:13 busqueda ok; busqueda ok; busqueda ok",
   "12-23 19:27 busqueda ok",
@@ -302,7 +300,9 @@
   "12-24 01:40 busqueda ok; ficha B0G75WQKTT ok; ficha B0G756CBJ1 ok",
   "12-24 01:41 busqueda ok; busqueda ok; busqueda ok",
   "12-24 01:55 busqueda ok; ficha B0FTP523RH ok",
-  "12-24 01:55 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B00V5Q1N1I ok"
+  "12-24 01:55 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B00V5Q1N1I ok",
+  "12-24 02:09 busqueda 200 de 2288 bytes, reintento ok; ficha B0G76PM4FZ ok; ficha B0G76569Q9 ok; ficha B0G76YF472 ok",
+  "12-24 02:09 busqueda ok; busqueda ok; busqueda ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1670,7 +1670,7 @@
    true,
    "microsd-64",
    1226.64,
-   1798095477
+   1798099777
   ],
   "B08PVY6K5T": [
    2410.5,
@@ -1766,7 +1766,7 @@
    false,
    "ps5",
    13092.24,
-   1798095467
+   1798099743
   ],
   "B0G76PM4FZ": [
    18091.74,
@@ -1774,7 +1774,7 @@
    false,
    "ps5",
    18091.74,
-   1798095467
+   1798099743
   ],
   "B0G76R6X1Z": [
    17178.0,
@@ -1790,7 +1790,7 @@
    false,
    "ps5",
    14791.74,
-   1798095467
+   1798099743
   ],
   "B0G86XR6F3": [
    17098.0,
@@ -1858,7 +1858,7 @@
    true,
    "microsd-64",
    668.59,
-   1798095477
+   1798099777
   ],
   "B0HMJ1GTV2": [
    712.49,
