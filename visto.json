@@ -24,13 +24,13 @@
    "precio": 827.19,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-24 17:13"
+   "visto": "2026-12-24 17:27"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 782.25,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-24 17:13"
+   "visto": "2026-12-24 17:27"
   },
   "Amazon|ps5|digital": {
    "precio": 12592.74,
@@ -42,13 +42,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-24 17:13"
+   "visto": "2026-12-24 17:27"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14879.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-24 17:13"
+   "visto": "2026-12-24 17:27"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
@@ -60,7 +60,7 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-24 17:13"
+   "visto": "2026-12-24 17:27"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -251,8 +251,6 @@
   }
  },
  "diag_amazon": [
-  "12-24 10:18 busqueda ok; ficha B0FTP523RH ok",
-  "12-24 10:19 busqueda 200 de 2312 bytes, reintento ok; busqueda ok; busqueda ok; ficha B0HKPPTV1X ok; ficha B084CJ96GT ok; ficha B00V5Q1N1I ok",
   "12-24 10:33 busqueda 200 de 2288 bytes, reintento ok; ficha B0G76PM4FZ ok; ficha B0G76569Q9 ok; ficha B0G76YF472 ok",
   "12-24 10:33 busqueda ok; busqueda ok; busqueda ok; ficha B07X1L86TL ok",
   "12-24 10:47 busqueda ok; ficha B0G756CBJ1 ok",
@@ -310,7 +308,9 @@
   "12-24 16:59 busqueda ok",
   "12-24 16:59 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B07X1L86TL ok",
   "12-24 17:13 busqueda 200 de 2283 bytes, reintento ok",
-  "12-24 17:14 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0HMJ1GTV2 ok"
+  "12-24 17:14 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0HMJ1GTV2 ok",
+  "12-24 17:27 busqueda ok",
+  "12-24 17:28 busqueda 503 de 1669 bytes, reintento ok; busqueda ok; busqueda 503 de 1669 bytes, reintento ok; ficha B0HKPPTV1X ok; ficha B084CJ96GT ok; ficha B00V5Q1N1I ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1654,7 +1654,7 @@
    false,
    "microsd-64",
    1396.3,
-   1798150641
+   1798154874
   ],
   "B07P3D6Y5B": [
    707.0,
@@ -1678,7 +1678,7 @@
    true,
    "microsd-64",
    1226.64,
-   1798150641
+   1798154874
   ],
   "B08PVY6K5T": [
    2313.74,
@@ -1866,7 +1866,7 @@
    true,
    "microsd-64",
    668.59,
-   1798150641
+   1798154874
   ],
   "B0HMJ1GTV2": [
    712.49,
