@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T00:14:08-06:00",
+ "generado": "2026-12-24T20:28:17-06:00",
  "metodo": "Precios con garantia en Mexico que se pueden pagar sin canje y sin bancos ajenos (lecturas del vigia y historia/). El piso esperado repite lo que hizo el modelo anterior (o la misma consola el anio pasado) en las mismas fechas, a la escala del precio de hoy; los topes salen de ese piso y del minimo de los ultimos 120 dias.",
  "variantes": {
   "fold8|normal": {
@@ -769,7 +769,7 @@
      "foro": 8,
      "keepa": 434,
      "prensa": 4,
-     "propio": 52
+     "propio": 56
     }
    },
    "nivel": {
@@ -778,8 +778,8 @@
    },
    "nombre": "PS5 Digital (sin lector)",
    "percentiles": {
-    "n": 404,
-    "p10": 8011,
+    "n": 405,
+    "p10": 8018,
     "p25": 8960,
     "p50": 9990
    },
@@ -837,7 +837,7 @@
    "sesgo": 0.15,
    "sin_confirmar_bajo": 6100,
    "tipico": {
-    "n": 23,
+    "n": 24,
     "precio": 12490
    },
    "topes": [
