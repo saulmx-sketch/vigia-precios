@@ -7,10 +7,6 @@
   "Gameplanet|ps5|digital": {
    "desde": "desde 2026-12-24 00:14",
    "precio": 10999.99
-  },
-  "Soriana|ps5|digital": {
-   "desde": "desde 2026-12-24 07:25",
-   "precio": 12490.0
   }
  },
  "ausente": {},
@@ -28,13 +24,13 @@
    "precio": 827.19,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-25 01:36"
+   "visto": "2026-12-25 01:52"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 782.25,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-25 01:36"
+   "visto": "2026-12-25 01:52"
   },
   "Amazon|ps5|digital": {
    "precio": 11399.0,
@@ -46,13 +42,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-25 01:36"
+   "visto": "2026-12-25 01:52"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14879.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-25 01:36"
+   "visto": "2026-12-25 01:52"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
@@ -64,13 +60,13 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-25 01:36"
+   "visto": "2026-12-25 01:52"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-24 07:25"
+   "visto": "2026-12-25 01:52"
   }
  },
  "cupones_cosechados": {
@@ -255,8 +251,6 @@
   }
  },
  "diag_amazon": [
-  "12-24 18:15 busqueda 200 de 2282 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
-  "12-24 18:15 busqueda ok; busqueda ok; busqueda ok",
   "12-24 18:29 busqueda ok",
   "12-24 18:30 busqueda ok; busqueda 503 de 1669 bytes, reintento ok; busqueda ok",
   "12-24 18:43 busqueda ok",
@@ -314,7 +308,9 @@
   "12-25 01:22 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
   "12-25 01:23 busqueda 200 de 2313 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok",
   "12-25 01:38 busqueda 200 de 2288 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
-  "12-25 01:38 busqueda ok; busqueda ok; busqueda ok"
+  "12-25 01:38 busqueda ok; busqueda ok; busqueda ok",
+  "12-25 01:52 busqueda ok",
+  "12-25 01:53 busqueda ok; busqueda 503 de 1669 bytes, reintento ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -325,7 +321,7 @@
   "Costco": 0,
   "Cupones": 0,
   "Cyberpuerta": 0,
-  "Elektra": 15,
+  "Elektra": 16,
   "Foro": 0,
   "Gameplanet": 0,
   "Liverpool": 0,
@@ -1660,7 +1656,7 @@
    false,
    "microsd-64",
    1396.3,
-   1798183340
+   1798185132
   ],
   "B07P3D6Y5B": [
    707.0,
@@ -1668,7 +1664,7 @@
    true,
    "microsd-64",
    707.0,
-   1798183340
+   1798185132
   ],
   "B07X1L86TL": [
    2030.43,
@@ -1676,7 +1672,7 @@
    false,
    "microsd-64",
    2030.43,
-   1798183340
+   1798185132
   ],
   "B084CJ96GT": [
    1226.64,
@@ -1684,7 +1680,7 @@
    true,
    "microsd-64",
    1226.64,
-   1798183340
+   1798185132
   ],
   "B08PVY6K5T": [
    2313.74,
@@ -1692,7 +1688,7 @@
    false,
    "microsd-64",
    2313.74,
-   1798183340
+   1798185132
   ],
   "B09SYJ9NNX": [
    6999.0,
@@ -1748,7 +1744,7 @@
    false,
    "microsd-64",
    689.0,
-   1798183340
+   1798185132
   ],
   "B0G4NPJB3K": [
    15098.5,
@@ -1872,7 +1868,7 @@
    true,
    "microsd-64",
    668.59,
-   1798183340
+   1798185132
   ],
   "B0HMJ1GTV2": [
    712.49,
@@ -1880,7 +1876,7 @@
    true,
    "microsd-64",
    712.49,
-   1798183340
+   1798185132
   ]
  },
  "vistos": {
