@@ -1,9 +1,5 @@
 {
  "agotados": {
-  "Amazon|ps5|digital": {
-   "desde": "desde 2026-12-24 18:29",
-   "precio": 12592.74
-  },
   "Gameplanet|ps5|digital": {
    "desde": "desde 2026-12-24 00:14",
    "precio": 10999.99
@@ -17,7 +13,9 @@
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
- "caida_desde": {},
+ "caida_desde": {
+  "Amazon (microsd-64)": "2026-12-25T02:43+00:00"
+ },
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|microsd-64|he-64": {
@@ -33,22 +31,22 @@
    "visto": "2026-12-24 20:28"
   },
   "Amazon|ps5|digital": {
-   "precio": 12592.74,
+   "precio": 11399.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.amazon.com.mx/dp/B0FTP523RH?th=1&psc=1",
-   "visto": "2026-12-24 18:29"
+   "visto": "2026-12-24 20:43"
   },
   "Chedraui|ps5|digital": {
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-24 20:28"
+   "visto": "2026-12-24 20:43"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14879.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-24 20:28"
+   "visto": "2026-12-24 20:43"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
@@ -60,7 +58,7 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-24 20:28"
+   "visto": "2026-12-24 20:43"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -251,8 +249,6 @@
   }
  },
  "diag_amazon": [
-  "12-24 13:24 busqueda ok",
-  "12-24 13:25 busqueda 200 de 2304 bytes, reintento ok; busqueda ok; busqueda ok",
   "12-24 13:39 busqueda ok; ficha B0G75WQKTT ok",
   "12-24 13:39 busqueda 200 de 2310 bytes, reintento ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok",
   "12-24 13:53 busqueda ok; ficha B0FTP523RH ok",
@@ -310,12 +306,14 @@
   "12-24 20:13 busqueda 503 de 1669 bytes, reintento ok",
   "12-24 20:14 busqueda 503 de 1669 bytes, reintento ok; busqueda ok; busqueda ok",
   "12-24 20:28 busqueda 200 de 2283 bytes, reintento ok",
-  "12-24 20:29 busqueda 503 de 1669 bytes, reintento ok; busqueda ok; busqueda 503 de 1669 bytes, reintento ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok; ficha B07X1L86TL ok"
+  "12-24 20:29 busqueda 503 de 1669 bytes, reintento ok; busqueda ok; busqueda 503 de 1669 bytes, reintento ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok; ficha B07X1L86TL ok",
+  "12-24 20:44 busqueda 503 de 1669 bytes, reintento ok; ficha B0FTP523RH ok",
+  "12-24 20:44 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B 503 de 322 bytes"
  ],
  "fallos": 0,
  "fallos_fuente": {
   "Amazon": 0,
-  "Amazon (microsd-64)": 0,
+  "Amazon (microsd-64)": 1,
   "Amazon (ps5)": 0,
   "Chedraui": 0,
   "Costco": 0,
@@ -1646,7 +1644,9 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {},
+ "ultimo_error": {
+  "Amazon (microsd-64)": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B07P3D6Y5B"
+ },
  "vendedor_amazon": {
   "B00V5Q1N1I": [
    1396.3,
@@ -1654,7 +1654,7 @@
    false,
    "microsd-64",
    1396.3,
-   1798162122
+   1798166664
   ],
   "B07P3D6Y5B": [
    707.0,
@@ -1729,12 +1729,12 @@
    1798163892
   ],
   "B0FTP523RH": [
-   12592.74,
+   11399.0,
    "Amazon México",
    false,
    "ps5",
-   12592.74,
-   1798157644
+   11399.0,
+   1798166635
   ],
   "B0FVPMBYDJ": [
    689.0,
