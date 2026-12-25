@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T20:28:17-06:00",
+ "generado": "2026-12-25T16:34:45-06:00",
  "metodo": "Precios con garantia en Mexico que se pueden pagar sin canje y sin bancos ajenos (lecturas del vigia y historia/). El piso esperado repite lo que hizo el modelo anterior (o la misma consola el anio pasado) en las mismas fechas, a la escala del precio de hoy; los topes salen de ese piso y del minimo de los ultimos 120 dias.",
  "variantes": {
   "fold8|normal": {
@@ -9,16 +9,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 33,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 32,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 38,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 37,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -66,16 +66,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 33,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 32,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 38,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 37,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -130,16 +130,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 33,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 32,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 38,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 37,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -155,15 +155,7 @@
     "rastro": "historia/foro_fold8.csv:1183316",
     "tienda": "Samsung"
    },
-   "minimo_30d": {
-    "condicion": "con cupones FOLD8_20CLUB + BF1000; sin cupon $40,799; promocion vigente hasta 2026-12-01",
-    "fecha": "2026-11-25",
-    "fuente": "propio",
-    "garantia": "si",
-    "precio": 31639.2,
-    "rastro": "historial_precios.csv:2026-11-25 22:41|Samsung|normal-512",
-    "tienda": "Samsung"
-   },
+   "minimo_30d": null,
    "minimo_ciclo": {
     "fecha": "2026-11-11",
     "fuente": "keepa",
@@ -222,16 +214,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 33,
-     "motivo": "sin nivel propio: 4 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 32,
+     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 38,
-     "motivo": "sin nivel propio: 4 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 37,
+     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -287,16 +279,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 33,
-     "motivo": "sin nivel propio: 4 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 32,
+     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 38,
-     "motivo": "sin nivel propio: 4 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 37,
+     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -313,13 +305,13 @@
     "tienda": "Samsung"
    },
    "minimo_30d": {
-    "condicion": "con cupones FOLD8_25CLUB + BF1000; sin cupon $63,499; promocion vigente hasta 2026-12-01; hasta 24 meses sin intereses con BBVA",
-    "fecha": "2026-11-25",
+    "condicion": "",
+    "fecha": "2026-11-26",
     "fuente": "propio",
     "garantia": "si",
-    "precio": 46624.25,
-    "rastro": "historial_precios.csv:2026-11-25 22:57|Samsung|ultra-1tb",
-    "tienda": "Samsung"
+    "precio": 55999,
+    "rastro": "historial_precios.csv:2026-11-26 10:40|Liverpool|ultra-1tb",
+    "tienda": "Liverpool"
    },
    "minimo_ciclo": null,
    "n_datos": {
@@ -377,16 +369,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 33,
-     "motivo": "sin nivel propio: 4 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 32,
+     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 38,
-     "motivo": "sin nivel propio: 4 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 37,
+     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -404,12 +396,12 @@
    },
    "minimo_30d": {
     "condicion": "",
-    "fecha": "2026-11-25",
+    "fecha": "2026-11-26",
     "fuente": "propio",
     "garantia": "si",
-    "precio": 34394.83,
-    "rastro": "historial_precios.csv:2026-11-25 01:54|Amazon|ultra-512",
-    "tienda": "Amazon"
+    "precio": 44999,
+    "rastro": "historial_precios.csv:2026-11-26 10:40|Liverpool|ultra-512",
+    "tienda": "Liverpool"
    },
    "minimo_ciclo": {
     "fecha": "2026-10-13",
@@ -492,16 +484,16 @@
     "condicion_de_acceso": 0,
     "descartadas": {},
     "validas": {
-     "propio": 14
+     "propio": 16
     }
    },
    "nivel": null,
    "nombre": "SanDisk alta resistencia 64 GB",
    "percentiles": {
-    "n": 9,
+    "n": 10,
     "p10": 730.28,
-    "p25": 737.73,
-    "p50": 810.82
+    "p25": 755.82,
+    "p50": 811.65
    },
    "piso": null,
    "pisos_esperados": [],
@@ -509,8 +501,8 @@
    "sesgo": 0.15,
    "sin_confirmar_bajo": null,
    "tipico": {
-    "n": 9,
-    "precio": 810.82
+    "n": 10,
+    "precio": 811.65
    },
    "topes": [
     585,
@@ -555,16 +547,16 @@
     "condicion_de_acceso": 0,
     "descartadas": {},
     "validas": {
-     "propio": 25
+     "propio": 27
     }
    },
    "nivel": null,
    "nombre": "SanDisk videovigilancia 64 GB",
    "percentiles": {
-    "n": 12,
-    "p10": 561.37,
-    "p25": 561.49,
-    "p50": 790.92
+    "n": 13,
+    "p10": 561.38,
+    "p25": 561.5,
+    "p50": 782.25
    },
    "piso": null,
    "pisos_esperados": [],
@@ -572,8 +564,8 @@
    "sesgo": 0.15,
    "sin_confirmar_bajo": null,
    "tipico": {
-    "n": 12,
-    "precio": 790.92
+    "n": 13,
+    "precio": 782.25
    },
    "topes": [
     430,
@@ -601,20 +593,20 @@
    "analogo": "misma_consola",
    "analogos": [
     {
-     "base": "la misma consola llegó a $7,299 en Cyberpuerta el 11 ene 2026, 4 % debajo de su nivel de diciembre",
+     "base": "la misma consola llegó a $7,299 en Cyberpuerta el 11 ene 2026, 5 % debajo de su nivel de diciembre",
      "desfase": 364,
      "dias_antes": 30,
-     "dias_futuro": 38,
+     "dias_futuro": 37,
      "fecha": "2027-01-10",
      "fecha_analogo": "2026-01-11",
      "minimos": {
-      "30": 12003,
-      "7": 12630,
-      "horizonte": 12003
+      "30": 11863,
+      "7": 12986,
+      "horizonte": 11863
      },
-     "nivel": 7595,
+     "nivel": 7685,
      "nombre": "PS5 Digital un año antes",
-     "piso": 12003,
+     "piso": 11863,
      "rastro": "historia/foro_ps5.csv:1125749",
      "usado": true
     },
@@ -622,7 +614,7 @@
      "base": "la misma consola llegó a $7,919 en Amazon el 1 ene 2025, 13 % debajo de su nivel de diciembre",
      "desfase": 728,
      "dias_antes": 18,
-     "dias_futuro": 22,
+     "dias_futuro": 21,
      "fecha": "2026-12-30",
      "fecha_analogo": "2025-01-01",
      "minimos": {
@@ -645,7 +637,7 @@
        "dias": 7,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 7 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 0
       },
       {
@@ -653,12 +645,12 @@
        "dias": 30,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 30 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2027-01-23",
+       "hasta_fecha": "2027-01-24",
        "veces": 0
       },
       {
        "de": 2,
-       "dias": 38,
+       "dias": 37,
        "frase": "en ninguno de los 2 años parecidos bajó más de aquí al 31 ene 2027",
        "hasta": null,
        "hasta_fecha": "2027-01-31",
@@ -675,7 +667,7 @@
        "dias": 7,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 7 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 0
       },
       {
@@ -683,12 +675,12 @@
        "dias": 30,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 30 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2027-01-23",
+       "hasta_fecha": "2027-01-24",
        "veces": 0
       },
       {
        "de": 2,
-       "dias": 38,
+       "dias": 37,
        "frase": "en ninguno de los 2 años parecidos bajó más de aquí al 31 ene 2027",
        "hasta": null,
        "hasta_fecha": "2027-01-31",
@@ -705,7 +697,7 @@
        "dias": 7,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 7 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2026-12-31",
+       "hasta_fecha": "2027-01-01",
        "veces": 0
       },
       {
@@ -713,12 +705,12 @@
        "dias": 30,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 30 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2027-01-23",
+       "hasta_fecha": "2027-01-24",
        "veces": 0
       },
       {
        "de": 2,
-       "dias": 38,
+       "dias": 37,
        "frase": "en ninguno de los 2 años parecidos bajó más de aquí al 31 ene 2027",
        "hasta": null,
        "hasta_fecha": "2027-01-31",
@@ -769,7 +761,7 @@
      "foro": 8,
      "keepa": 434,
      "prensa": 4,
-     "propio": 56
+     "propio": 62
     }
    },
    "nivel": {
@@ -778,8 +770,8 @@
    },
    "nombre": "PS5 Digital (sin lector)",
    "percentiles": {
-    "n": 405,
-    "p10": 8018,
+    "n": 406,
+    "p10": 8025,
     "p25": 8960,
     "p50": 9990
    },
@@ -788,10 +780,10 @@
     "fecha": "2026-12-30",
     "horizonte": "2027-01-31",
     "n_analogos": 2,
-    "precio": 11460,
+    "precio": 11390,
     "rango": [
      10917,
-     12003
+     11863
     ],
     "rastros": [
      "historia/foro_ps5.csv:1125749",
@@ -805,13 +797,13 @@
      "evento": "Navidad 2026",
      "fin": "2027-01-06",
      "inicio": "2026-12-16",
-     "piso": 11773,
+     "piso": 11951,
      "rango": [
       10917,
-      12630
+      12986
      ],
      "rastros": [
-      "historia/keepa_ps5.csv:B0FTP523RH:2025-12-26",
+      "historia/keepa_ps5.csv:B0FTP523RH:2026-01-01",
       "historia/prensa2.csv:A6-14"
      ],
      "tipo": "analogo"
@@ -821,10 +813,10 @@
      "evento": "Cuesta de enero 2027",
      "fin": "2027-01-31",
      "inicio": "2027-01-07",
-     "piso": 11771,
+     "piso": 11701,
      "rango": [
       11539,
-      12003
+      11863
      ],
      "rastros": [
       "historia/foro_ps5.csv:1125749",
@@ -848,17 +840,17 @@
    "topes_calculados": [
     7700,
     11600,
-    12100
+    12000
    ],
    "topes_manual": [
     7500,
     9000,
     10800
    ],
-   "topes_nota": "el mirar calculado (12100) no llega a 10 % de rebaja sobre la lista (12499): queda el de a mano",
+   "topes_nota": "el mirar calculado (12000) no llega a 10 % de rebaja sobre la lista (12499): queda el de a mano",
    "topes_origen": "fracciones"
   }
  },
- "vence": "2027-01-23",
+ "vence": "2027-01-24",
  "version": 1
 }
