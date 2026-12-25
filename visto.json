@@ -28,13 +28,13 @@
    "precio": 815.86,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-25 16:34"
+   "visto": "2026-12-25 16:48"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 773.42,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-25 16:34"
+   "visto": "2026-12-25 16:48"
   },
   "Amazon|ps5|digital": {
    "precio": 11399.0,
@@ -46,13 +46,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-25 16:34"
+   "visto": "2026-12-25 16:48"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-25 16:34"
+   "visto": "2026-12-25 16:48"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
@@ -64,7 +64,7 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-25 16:34"
+   "visto": "2026-12-25 16:48"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -255,8 +255,6 @@
   }
  },
  "diag_amazon": [
-  "12-25 09:23 busqueda ok",
-  "12-25 09:23 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok",
   "12-25 09:37 busqueda ok",
   "12-25 09:38 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok",
   "12-25 09:53 busqueda 503 de 1669 bytes, reintento ok",
@@ -314,7 +312,9 @@
   "12-25 16:20 busqueda ok",
   "12-25 16:20 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B084CJ96GT ok; ficha B07X1L86TL ok",
   "12-25 16:34 busqueda ok",
-  "12-25 16:34 busqueda ok; busqueda ok; busqueda ok; ficha B00V5Q1N1I ok"
+  "12-25 16:34 busqueda ok; busqueda ok; busqueda ok; ficha B00V5Q1N1I ok",
+  "12-25 16:48 busqueda ok",
+  "12-25 16:49 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok; ficha B0HKPPTV1X ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -325,7 +325,7 @@
   "Costco": 0,
   "Cupones": 0,
   "Cyberpuerta": 0,
-  "Elektra": 75,
+  "Elektra": 76,
   "Foro": 0,
   "Gameplanet": 0,
   "Liverpool": 0,
@@ -1748,7 +1748,7 @@
    false,
    "microsd-64",
    689.0,
-   1798234681
+   1798238936
   ],
   "B0G4NPJB3K": [
    15098.5,
@@ -1872,7 +1872,7 @@
    true,
    "microsd-64",
    661.04,
-   1798234681
+   1798238936
   ],
   "B0HMJ1GTV2": [
    702.73,
@@ -1880,7 +1880,7 @@
    true,
    "microsd-64",
    702.73,
-   1798234681
+   1798238936
   ]
  },
  "vistos": {
