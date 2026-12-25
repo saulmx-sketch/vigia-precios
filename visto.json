@@ -10,12 +10,14 @@
   }
  },
  "ausente": {
-  "Amazon|ps5|digital": 2
+  "Amazon|ps5|digital": 3
  },
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
- "caida_desde": {},
+ "caida_desde": {
+  "Amazon (microsd-64)": "2026-12-25T01:13+00:00"
+ },
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|microsd-64|he-64": {
@@ -40,13 +42,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-24 18:58"
+   "visto": "2026-12-24 19:13"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14879.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-24 18:58"
+   "visto": "2026-12-24 19:13"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
@@ -58,7 +60,7 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-24 18:58"
+   "visto": "2026-12-24 19:13"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -249,8 +251,6 @@
   }
  },
  "diag_amazon": [
-  "12-24 11:58 busqueda ok; ficha B0G756CBJ1 ok",
-  "12-24 11:58 busqueda ok; busqueda ok; busqueda ok",
   "12-24 12:13 busqueda 200 de 2282 bytes, reintento ok",
   "12-24 12:13 busqueda ok; busqueda ok; busqueda ok",
   "12-24 12:27 busqueda 200 de 2283 bytes, reintento ok; ficha B0G75WQKTT ok",
@@ -308,12 +308,14 @@
   "12-24 18:43 busqueda ok",
   "12-24 18:44 busqueda ok; busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok",
   "12-24 18:58 busqueda ok",
-  "12-24 18:59 busqueda ok; busqueda ok; busqueda 503 de 1669 bytes, reintento ok"
+  "12-24 18:59 busqueda ok; busqueda ok; busqueda 503 de 1669 bytes, reintento ok",
+  "12-24 19:13 busqueda 503 de 1669 bytes, reintento ok",
+  "12-24 19:14 busqueda ok; busqueda 503 de 1669 bytes, reintento ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B 503 de 322 bytes"
  ],
  "fallos": 0,
  "fallos_fuente": {
   "Amazon": 0,
-  "Amazon (microsd-64)": 0,
+  "Amazon (microsd-64)": 1,
   "Amazon (ps5)": 0,
   "Chedraui": 0,
   "Costco": 0,
@@ -1644,7 +1646,9 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {},
+ "ultimo_error": {
+  "Amazon (microsd-64)": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B07P3D6Y5B"
+ },
  "vendedor_amazon": {
   "B00V5Q1N1I": [
    1396.3,
@@ -1652,7 +1656,7 @@
    false,
    "microsd-64",
    1396.3,
-   1798159437
+   1798161230
   ],
   "B07P3D6Y5B": [
    707.0,
