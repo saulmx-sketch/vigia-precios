@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T16:34:45-06:00",
+ "generado": "2026-12-26T12:45:20-06:00",
  "metodo": "Precios con garantia en Mexico que se pueden pagar sin canje y sin bancos ajenos (lecturas del vigia y historia/). El piso esperado repite lo que hizo el modelo anterior (o la misma consola el anio pasado) en las mismas fechas, a la escala del precio de hoy; los topes salen de ese piso y del minimo de los ultimos 120 dias.",
  "variantes": {
   "fold8|normal": {
@@ -9,16 +9,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 32,
-     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 31,
+     "motivo": "sin nivel propio: 1 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 37,
-     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 36,
+     "motivo": "sin nivel propio: 1 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -66,16 +66,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 32,
-     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 31,
+     "motivo": "sin nivel propio: 1 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 37,
-     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 36,
+     "motivo": "sin nivel propio: 1 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -130,16 +130,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 32,
-     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 31,
+     "motivo": "sin nivel propio: 1 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 37,
-     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 36,
+     "motivo": "sin nivel propio: 1 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -214,16 +214,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 32,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 31,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 37,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 36,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -279,16 +279,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 32,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 31,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 37,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 36,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -304,15 +304,7 @@
     "rastro": "historia/foro_fold8.csv:1198652",
     "tienda": "Samsung"
    },
-   "minimo_30d": {
-    "condicion": "",
-    "fecha": "2026-11-26",
-    "fuente": "propio",
-    "garantia": "si",
-    "precio": 55999,
-    "rastro": "historial_precios.csv:2026-11-26 10:40|Liverpool|ultra-1tb",
-    "tienda": "Liverpool"
-   },
+   "minimo_30d": null,
    "minimo_ciclo": null,
    "n_datos": {
     "ajeno": 1,
@@ -369,16 +361,16 @@
     {
      "desfase": 364,
      "dias_antes": 23,
-     "dias_futuro": 32,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 31,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold7",
      "usado": false
     },
     {
      "desfase": 728,
      "dias_antes": 29,
-     "dias_futuro": 37,
-     "motivo": "sin nivel propio: 3 dias con dato en los ultimos 30 (hacen falta 5)",
+     "dias_futuro": 36,
+     "motivo": "sin nivel propio: 2 dias con dato en los ultimos 30 (hacen falta 5)",
      "nombre": "Fold6",
      "usado": false
     }
@@ -394,15 +386,7 @@
     "rastro": "historia/foro_fold8.csv:1198861",
     "tienda": "Samsung"
    },
-   "minimo_30d": {
-    "condicion": "",
-    "fecha": "2026-11-26",
-    "fuente": "propio",
-    "garantia": "si",
-    "precio": 44999,
-    "rastro": "historial_precios.csv:2026-11-26 10:40|Liverpool|ultra-512",
-    "tienda": "Liverpool"
-   },
+   "minimo_30d": null,
    "minimo_ciclo": {
     "fecha": "2026-10-13",
     "fuente": "foro",
@@ -547,16 +531,16 @@
     "condicion_de_acceso": 0,
     "descartadas": {},
     "validas": {
-     "propio": 27
+     "propio": 28
     }
    },
    "nivel": null,
    "nombre": "SanDisk videovigilancia 64 GB",
    "percentiles": {
-    "n": 13,
-    "p10": 561.38,
-    "p25": 561.5,
-    "p50": 782.25
+    "n": 14,
+    "p10": 561.39,
+    "p25": 572.9,
+    "p50": 776.89
    },
    "piso": null,
    "pisos_esperados": [],
@@ -564,8 +548,8 @@
    "sesgo": 0.15,
    "sin_confirmar_bajo": null,
    "tipico": {
-    "n": 13,
-    "precio": 782.25
+    "n": 14,
+    "precio": 776.89
    },
    "topes": [
     430,
@@ -596,25 +580,25 @@
      "base": "la misma consola llegó a $7,299 en Cyberpuerta el 11 ene 2026, 5 % debajo de su nivel de diciembre",
      "desfase": 364,
      "dias_antes": 30,
-     "dias_futuro": 37,
+     "dias_futuro": 36,
      "fecha": "2027-01-10",
      "fecha_analogo": "2026-01-11",
      "minimos": {
-      "30": 11863,
-      "7": 12986,
-      "horizonte": 11863
+      "30": 11847,
+      "7": 12969,
+      "horizonte": 11847
      },
-     "nivel": 7685,
+     "nivel": 7695,
      "nombre": "PS5 Digital un año antes",
-     "piso": 11863,
+     "piso": 11847,
      "rastro": "historia/foro_ps5.csv:1125749",
      "usado": true
     },
     {
      "base": "la misma consola llegó a $7,919 en Amazon el 1 ene 2025, 13 % debajo de su nivel de diciembre",
      "desfase": 728,
-     "dias_antes": 18,
-     "dias_futuro": 21,
+     "dias_antes": 19,
+     "dias_futuro": 20,
      "fecha": "2026-12-30",
      "fecha_analogo": "2025-01-01",
      "minimos": {
@@ -637,7 +621,7 @@
        "dias": 7,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 7 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2027-01-01",
+       "hasta_fecha": "2027-01-02",
        "veces": 0
       },
       {
@@ -645,12 +629,12 @@
        "dias": 30,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 30 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2027-01-24",
+       "hasta_fecha": "2027-01-25",
        "veces": 0
       },
       {
        "de": 2,
-       "dias": 37,
+       "dias": 36,
        "frase": "en ninguno de los 2 años parecidos bajó más de aquí al 31 ene 2027",
        "hasta": null,
        "hasta_fecha": "2027-01-31",
@@ -667,7 +651,7 @@
        "dias": 7,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 7 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2027-01-01",
+       "hasta_fecha": "2027-01-02",
        "veces": 0
       },
       {
@@ -675,12 +659,12 @@
        "dias": 30,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 30 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2027-01-24",
+       "hasta_fecha": "2027-01-25",
        "veces": 0
       },
       {
        "de": 2,
-       "dias": 37,
+       "dias": 36,
        "frase": "en ninguno de los 2 años parecidos bajó más de aquí al 31 ene 2027",
        "hasta": null,
        "hasta_fecha": "2027-01-31",
@@ -697,7 +681,7 @@
        "dias": 7,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 7 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2027-01-01",
+       "hasta_fecha": "2027-01-02",
        "veces": 0
       },
       {
@@ -705,12 +689,12 @@
        "dias": 30,
        "frase": "en ninguno de los 2 años parecidos bajó más en los 30 días siguientes",
        "hasta": null,
-       "hasta_fecha": "2027-01-24",
+       "hasta_fecha": "2027-01-25",
        "veces": 0
       },
       {
        "de": 2,
-       "dias": 37,
+       "dias": 36,
        "frase": "en ninguno de los 2 años parecidos bajó más de aquí al 31 ene 2027",
        "hasta": null,
        "hasta_fecha": "2027-01-31",
@@ -761,7 +745,7 @@
      "foro": 8,
      "keepa": 434,
      "prensa": 4,
-     "propio": 62
+     "propio": 63
     }
    },
    "nivel": {
@@ -770,8 +754,8 @@
    },
    "nombre": "PS5 Digital (sin lector)",
    "percentiles": {
-    "n": 406,
-    "p10": 8025,
+    "n": 407,
+    "p10": 8032,
     "p25": 8960,
     "p50": 9990
    },
@@ -780,10 +764,10 @@
     "fecha": "2026-12-30",
     "horizonte": "2027-01-31",
     "n_analogos": 2,
-    "precio": 11390,
+    "precio": 11382,
     "rango": [
      10917,
-     11863
+     11847
     ],
     "rastros": [
      "historia/foro_ps5.csv:1125749",
@@ -797,10 +781,10 @@
      "evento": "Navidad 2026",
      "fin": "2027-01-06",
      "inicio": "2026-12-16",
-     "piso": 11951,
+     "piso": 11943,
      "rango": [
       10917,
-      12986
+      12969
      ],
      "rastros": [
       "historia/keepa_ps5.csv:B0FTP523RH:2026-01-01",
@@ -813,10 +797,10 @@
      "evento": "Cuesta de enero 2027",
      "fin": "2027-01-31",
      "inicio": "2027-01-07",
-     "piso": 11701,
+     "piso": 11693,
      "rango": [
       11539,
-      11863
+      11847
      ],
      "rastros": [
       "historia/foro_ps5.csv:1125749",
@@ -851,6 +835,6 @@
    "topes_origen": "fracciones"
   }
  },
- "vence": "2027-01-24",
+ "vence": "2027-01-25",
  "version": 1
 }
