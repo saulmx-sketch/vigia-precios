@@ -9,7 +9,9 @@
    "precio": 10999.99
   }
  },
- "ausente": {},
+ "ausente": {
+  "Soriana|ps5|digital": 1
+ },
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [
@@ -24,13 +26,13 @@
    "precio": 815.86,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-26 18:27"
+   "visto": "2026-12-26 18:41"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 771.54,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-26 18:27"
+   "visto": "2026-12-26 18:41"
   },
   "Amazon|ps5|digital": {
    "precio": 11399.0,
@@ -42,13 +44,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-26 18:27"
+   "visto": "2026-12-26 18:41"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-26 18:27"
+   "visto": "2026-12-26 18:41"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
@@ -60,7 +62,7 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-26 18:27"
+   "visto": "2026-12-26 18:41"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -251,8 +253,6 @@
   }
  },
  "diag_amazon": [
-  "12-26 11:34 busqueda ok",
-  "12-26 11:34 busqueda ok; busqueda ok; busqueda ok",
   "12-26 11:48 busqueda ok",
   "12-26 11:49 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok",
   "12-26 12:03 busqueda ok",
@@ -310,7 +310,9 @@
   "12-26 18:13 busqueda ok",
   "12-26 18:13 busqueda ok; busqueda ok; busqueda ok; ficha B084CJ96GT ok; ficha B0HKPPTV1X ok; ficha B07X1L86TL ok",
   "12-26 18:27 busqueda ok",
-  "12-26 18:27 busqueda ok; busqueda ok; busqueda ok"
+  "12-26 18:27 busqueda ok; busqueda ok; busqueda ok",
+  "12-26 18:41 busqueda ok",
+  "12-26 18:41 busqueda ok; busqueda ok; busqueda ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -321,7 +323,7 @@
   "Costco": 0,
   "Cupones": 0,
   "Cyberpuerta": 0,
-  "Elektra": 183,
+  "Elektra": 184,
   "Foro": 0,
   "Gameplanet": 0,
   "Liverpool": 0,
