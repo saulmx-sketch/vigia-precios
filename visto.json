@@ -20,9 +20,7 @@
   "Elektra"
  ],
  "caida_desde": {
-  "Elektra": "2026-12-25T04:02+00:00",
-  "Gameplanet": "2026-12-27T13:18+00:00",
-  "Soriana": "2026-12-27T13:18+00:00"
+  "Elektra": "2026-12-25T04:02+00:00"
  },
  "ciego_avisado": false,
  "conocidos": {
@@ -30,13 +28,13 @@
    "precio": 815.86,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-27 07:18"
+   "visto": "2026-12-27 07:32"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 771.08,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-27 07:18"
+   "visto": "2026-12-27 07:32"
   },
   "Amazon|ps5|digital": {
    "precio": 11399.0,
@@ -48,13 +46,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-27 07:18"
+   "visto": "2026-12-27 07:32"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-27 07:18"
+   "visto": "2026-12-27 07:32"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
@@ -66,7 +64,7 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-27 07:18"
+   "visto": "2026-12-27 07:32"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -257,8 +255,6 @@
   }
  },
  "diag_amazon": [
-  "12-27 00:24 busqueda ok",
-  "12-27 00:25 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0HMJ1GTV2 ok; ficha B084CJ96GT ok",
   "12-27 00:40 busqueda 200 de 2283 bytes, reintento 200 de 2283 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
   "12-27 00:40 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B07X1L86TL ok",
   "12-27 00:54 busqueda ok",
@@ -316,7 +312,9 @@
   "12-27 07:03 busqueda ok",
   "12-27 07:03 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0HKPPTV1X ok",
   "12-27 07:18 busqueda 200 de 2275 bytes, reintento ok",
-  "12-27 07:18 busqueda ok; busqueda ok; busqueda ok"
+  "12-27 07:18 busqueda ok; busqueda ok; busqueda ok",
+  "12-27 07:32 busqueda ok",
+  "12-27 07:32 busqueda 200 de 2318 bytes, reintento ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok; ficha B084CJ96GT ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -327,12 +325,12 @@
   "Costco": 0,
   "Cupones": 0,
   "Cyberpuerta": 0,
-  "Elektra": 237,
+  "Elektra": 238,
   "Foro": 0,
-  "Gameplanet": 1,
+  "Gameplanet": 0,
   "Liverpool": 0,
   "Samsung": 0,
-  "Soriana": 1
+  "Soriana": 0
  },
  "promos": {
   "cerradas": {
@@ -1653,9 +1651,7 @@
  },
  "sembrado": true,
  "ultimo_error": {
-  "Elektra": "Elektra respondio 403",
-  "Gameplanet": "Gameplanet respondio 403 (6673 bytes)",
-  "Soriana": "Soriana respondio 403 (15 bytes) sin el bloque ld+json ItemList"
+  "Elektra": "Elektra respondio 403"
  },
  "vendedor_amazon": {
   "B00V5Q1N1I": [
@@ -1688,7 +1684,7 @@
    true,
    "microsd-64",
    1209.84,
-   1798374086
+   1798378333
   ],
   "B08PVY6K5T": [
    2410.5,
@@ -1884,7 +1880,7 @@
    true,
    "microsd-64",
    721.37,
-   1798374086
+   1798378333
   ]
  },
  "vistos": {
