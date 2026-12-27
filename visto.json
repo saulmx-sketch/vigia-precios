@@ -20,6 +20,7 @@
   "Elektra"
  ],
  "caida_desde": {
+  "Amazon (ps5)": "2026-12-27T21:48+00:00",
   "Elektra": "2026-12-25T04:02+00:00"
  },
  "ciego_avisado": false,
@@ -28,13 +29,13 @@
    "precio": 815.86,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-27 15:34"
+   "visto": "2026-12-27 15:48"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 771.08,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-27 15:34"
+   "visto": "2026-12-27 15:48"
   },
   "Amazon|ps5|digital": {
    "precio": 11399.0,
@@ -46,13 +47,13 @@
    "precio": 12499.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-27 15:34"
+   "visto": "2026-12-27 15:48"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-27 15:34"
+   "visto": "2026-12-27 15:48"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
@@ -64,7 +65,7 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-27 15:34"
+   "visto": "2026-12-27 15:48"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -255,8 +256,6 @@
   }
  },
  "diag_amazon": [
-  "12-27 08:43 busqueda ok",
-  "12-27 08:43 busqueda ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok; ficha B084CJ96GT ok",
   "12-27 08:57 busqueda ok",
   "12-27 08:57 busqueda 200 de 2312 bytes, reintento ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B07X1L86TL ok",
   "12-27 09:11 busqueda ok",
@@ -314,18 +313,20 @@
   "12-27 15:20 busqueda ok",
   "12-27 15:20 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0HKPPTV1X ok",
   "12-27 15:34 busqueda ok",
-  "12-27 15:34 busqueda ok; busqueda ok; busqueda ok"
+  "12-27 15:34 busqueda ok; busqueda ok; busqueda ok",
+  "12-27 15:48 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ 503 de 322 bytes",
+  "12-27 15:49 busqueda ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok; ficha B084CJ96GT ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
   "Amazon": 0,
   "Amazon (microsd-64)": 0,
-  "Amazon (ps5)": 0,
+  "Amazon (ps5)": 1,
   "Chedraui": 0,
   "Costco": 0,
   "Cupones": 0,
   "Cyberpuerta": 0,
-  "Elektra": 272,
+  "Elektra": 273,
   "Foro": 0,
   "Gameplanet": 0,
   "Liverpool": 0,
@@ -1651,6 +1652,7 @@
  },
  "sembrado": true,
  "ultimo_error": {
+  "Amazon (ps5)": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B09SYJNFGQ",
   "Elektra": "Elektra respondio 403"
  },
  "vendedor_amazon": {
@@ -1684,7 +1686,7 @@
    true,
    "microsd-64",
    1209.84,
-   1798403874
+   1798408139
   ],
   "B08PVY6K5T": [
    2410.5,
@@ -1880,7 +1882,7 @@
    true,
    "microsd-64",
    721.37,
-   1798403874
+   1798408139
   ]
  },
  "vistos": {
