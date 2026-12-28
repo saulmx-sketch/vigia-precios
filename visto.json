@@ -17,7 +17,8 @@
  ],
  "caida_desde": {
   "Amazon (microsd-64)": "2026-12-28T09:31+00:00",
-  "Elektra": "2026-12-25T04:02+00:00"
+  "Elektra": "2026-12-25T04:02+00:00",
+  "Gameplanet": "2026-12-28T09:46+00:00"
  },
  "ciego_avisado": false,
  "conocidos": {
@@ -43,13 +44,13 @@
    "precio": 12495.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-28 03:31"
+   "visto": "2026-12-28 03:46"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-Digital-Bundle-Astro-Bot-y-Gran-Turismo-7-1TB-Wi-Fi-Negro-Blanco.html",
-   "visto": "2026-12-28 03:31"
+   "visto": "2026-12-28 03:46"
   },
   "Gameplanet|ps5|digital": {
    "precio": 10999.99,
@@ -61,13 +62,13 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-28 03:31"
+   "visto": "2026-12-28 03:46"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-28 03:31"
+   "visto": "2026-12-28 03:46"
   }
  },
  "cupones_cosechados": {
@@ -252,8 +253,6 @@
   }
  },
  "diag_amazon": [
-  "12-27 20:36 busqueda ok",
-  "12-27 20:36 busqueda ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok; ficha B084CJ96GT ok",
   "12-27 20:50 busqueda 200 de 2282 bytes, reintento ok",
   "12-27 20:50 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok",
   "12-27 21:05 busqueda 200 de 2283 bytes, reintento ok",
@@ -311,20 +310,22 @@
   "12-28 03:16 busqueda 200 de 2288 bytes, reintento ok",
   "12-28 03:17 busqueda ok; busqueda ok; busqueda ok",
   "12-28 03:31 busqueda 503 de 1669 bytes, reintento ok",
-  "12-28 03:32 busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T 503 de 322 bytes"
+  "12-28 03:32 busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T 503 de 322 bytes",
+  "12-28 03:46 busqueda ok",
+  "12-28 03:47 busqueda 503 de 1669 bytes, reintento ok; busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I 503 de 322 bytes"
  ],
  "fallos": 0,
  "fallos_fuente": {
   "Amazon": 0,
-  "Amazon (microsd-64)": 1,
+  "Amazon (microsd-64)": 2,
   "Amazon (ps5)": 0,
   "Chedraui": 0,
   "Costco": 0,
   "Cupones": 0,
   "Cyberpuerta": 0,
-  "Elektra": 322,
+  "Elektra": 323,
   "Foro": 0,
-  "Gameplanet": 0,
+  "Gameplanet": 1,
   "Liverpool": 0,
   "Samsung": 0,
   "Soriana": 0
@@ -1648,8 +1649,9 @@
  },
  "sembrado": true,
  "ultimo_error": {
-  "Amazon (microsd-64)": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B08PVY6K5T",
-  "Elektra": "Elektra respondio 403"
+  "Amazon (microsd-64)": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B00V5Q1N1I",
+  "Elektra": "Elektra respondio 403",
+  "Gameplanet": "Gameplanet respondio 502 en la ficha /products/consola-playstation-5-digital-edicion-limitada-battle-yellow-marvels-wolverine-playstation-5"
  },
  "vendedor_amazon": {
   "B00V5Q1N1I": [
