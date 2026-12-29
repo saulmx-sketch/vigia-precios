@@ -10,7 +10,7 @@
   }
  },
  "ausente": {
-  "Soriana|ps5|digital": 1
+  "Soriana|ps5|digital": 2
  },
  "avisado": {},
  "avisado_nivel": {},
@@ -18,6 +18,7 @@
   "Elektra"
  ],
  "caida_desde": {
+  "Amazon": "2026-12-29T04:55+00:00",
   "Elektra": "2026-12-25T04:02+00:00"
  },
  "ciego_avisado": false,
@@ -44,7 +45,7 @@
    "precio": 12495.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-28 22:41"
+   "visto": "2026-12-28 22:55"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
@@ -56,13 +57,13 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-28 22:41"
+   "visto": "2026-12-28 22:55"
   },
   "Liverpool|ps5|digital": {
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-28 22:41"
+   "visto": "2026-12-28 22:55"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -253,8 +254,6 @@
   }
  },
  "diag_amazon": [
-  "12-28 15:44 busqueda ok",
-  "12-28 15:44 busqueda ok; busqueda ok; busqueda ok; ficha B07X1L86TL ok",
   "12-28 15:58 busqueda ok",
   "12-28 15:58 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok",
   "12-28 16:13 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX 503 de 322 bytes",
@@ -312,18 +311,20 @@
   "12-28 22:27 busqueda ok",
   "12-28 22:27 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok",
   "12-28 22:41 busqueda ok",
-  "12-28 22:42 busqueda ok; busqueda ok; busqueda ok"
+  "12-28 22:42 busqueda ok; busqueda ok; busqueda ok",
+  "12-28 22:56 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX 503 de 322 bytes",
+  "12-28 22:57 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT 503 de 322 bytes"
  ],
  "fallos": 0,
  "fallos_fuente": {
-  "Amazon": 0,
+  "Amazon": 1,
   "Amazon (microsd-64)": 0,
   "Amazon (ps5)": 0,
   "Chedraui": 0,
   "Costco": 0,
   "Cupones": 0,
   "Cyberpuerta": 0,
-  "Elektra": 402,
+  "Elektra": 403,
   "Foro": 0,
   "Gameplanet": 0,
   "Liverpool": 0,
@@ -1649,6 +1650,7 @@
  },
  "sembrado": true,
  "ultimo_error": {
+  "Amazon": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B09SYJ9NNX",
   "Elektra": "Elektra respondio 403"
  },
  "vendedor_amazon": {
@@ -1666,7 +1668,7 @@
    true,
    "microsd-64",
    697.32,
-   1798518463
+   1798520187
   ],
   "B07X1L86TL": [
    1879.35,
@@ -1674,7 +1676,7 @@
    false,
    "microsd-64",
    1879.35,
-   1798515832
+   1798520187
   ],
   "B084CJ96GT": [
    1209.84,
