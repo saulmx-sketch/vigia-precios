@@ -9,7 +9,9 @@
    "precio": 14929.0
   }
  },
- "ausente": {},
+ "ausente": {
+  "Soriana|ps5|digital": 1
+ },
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [
@@ -24,13 +26,13 @@
    "precio": 815.86,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-28 22:27"
+   "visto": "2026-12-28 22:41"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 771.08,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-28 22:27"
+   "visto": "2026-12-28 22:41"
   },
   "Amazon|ps5|digital": {
    "precio": 11399.0,
@@ -42,7 +44,7 @@
    "precio": 12495.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-28 22:27"
+   "visto": "2026-12-28 22:41"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
@@ -54,13 +56,13 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-28 22:27"
+   "visto": "2026-12-28 22:41"
   },
   "Liverpool|ps5|digital": {
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-28 22:27"
+   "visto": "2026-12-28 22:41"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
@@ -251,8 +253,6 @@
   }
  },
  "diag_amazon": [
-  "12-28 15:29 busqueda ok",
-  "12-28 15:30 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0HMJ1GTV2 ok; ficha B084CJ96GT ok",
   "12-28 15:44 busqueda ok",
   "12-28 15:44 busqueda ok; busqueda ok; busqueda ok; ficha B07X1L86TL ok",
   "12-28 15:58 busqueda ok",
@@ -310,7 +310,9 @@
   "12-28 22:13 busqueda ok",
   "12-28 22:13 busqueda ok; busqueda ok; busqueda ok",
   "12-28 22:27 busqueda ok",
-  "12-28 22:27 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok"
+  "12-28 22:27 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok",
+  "12-28 22:41 busqueda ok",
+  "12-28 22:42 busqueda ok; busqueda ok; busqueda ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -321,7 +323,7 @@
   "Costco": 0,
   "Cupones": 0,
   "Cyberpuerta": 0,
-  "Elektra": 401,
+  "Elektra": 402,
   "Foro": 0,
   "Gameplanet": 0,
   "Liverpool": 0,
