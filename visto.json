@@ -20,13 +20,13 @@
    "precio": 815.86,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-30 11:35"
+   "visto": "2026-12-30 11:49"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 800.39,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-30 11:35"
+   "visto": "2026-12-30 11:49"
   },
   "Amazon|ps5|digital": {
    "precio": 11399.0,
@@ -38,7 +38,7 @@
    "precio": 12495.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-30 11:35"
+   "visto": "2026-12-30 11:49"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
@@ -50,19 +50,19 @@
    "precio": 10999.99,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.gameplanet.com/products/consola-playstation-5-digital-fortnite-flowering-playstation-5",
-   "visto": "2026-12-30 11:35"
+   "visto": "2026-12-30 11:49"
   },
   "Liverpool|ps5|digital": {
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-30 11:35"
+   "visto": "2026-12-30 11:49"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-30 11:35"
+   "visto": "2026-12-30 11:49"
   }
  },
  "cupones_cosechados": {
@@ -247,8 +247,6 @@
   }
  },
  "diag_amazon": [
-  "12-30 04:39 busqueda ok",
-  "12-30 04:39 busqueda ok; busqueda ok; busqueda ok",
   "12-30 04:53 busqueda ok",
   "12-30 04:53 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok",
   "12-30 05:07 busqueda ok",
@@ -306,7 +304,9 @@
   "12-30 11:21 busqueda 200 de 2282 bytes, reintento ok",
   "12-30 11:21 busqueda ok; busqueda ok; busqueda ok",
   "12-30 11:35 busqueda ok",
-  "12-30 11:35 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok"
+  "12-30 11:35 busqueda ok; busqueda ok; busqueda ok; ficha B07P3D6Y5B ok; ficha B0FVPMBYDJ ok; ficha B0HMJ1GTV2 ok",
+  "12-30 11:50 busqueda ok",
+  "12-30 11:50 busqueda ok; busqueda ok; busqueda ok; ficha B0HKPPTV1X ok; ficha B084CJ96GT ok; ficha B07X1L86TL ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1666,7 +1666,7 @@
    false,
    "microsd-64",
    1887.08,
-   1798647852
+   1798653002
   ],
   "B084CJ96GT": [
    1209.84,
@@ -1674,7 +1674,7 @@
    true,
    "microsd-64",
    1209.84,
-   1798648705
+   1798653002
   ],
   "B08PVY6K5T": [
    2410.5,
@@ -1862,7 +1862,7 @@
    true,
    "microsd-64",
    684.09,
-   1798648705
+   1798653002
   ],
   "B0HMJ1GTV2": [
    720.77,
