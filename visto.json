@@ -7,11 +7,13 @@
   "Cyberpuerta|ps5|digital": {
    "desde": "desde 2026-12-28 14:05",
    "precio": 14929.0
+  },
+  "Gameplanet|ps5|digital": {
+   "desde": "desde 2026-12-31 10:39",
+   "precio": 14999.99
   }
  },
- "ausente": {
-  "Gameplanet|ps5|digital": 3
- },
+ "ausente": {},
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
@@ -22,13 +24,13 @@
    "precio": 815.86,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2026-12-31 11:21"
+   "visto": "2026-12-31 11:36"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 801.56,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2026-12-31 11:21"
+   "visto": "2026-12-31 11:36"
   },
   "Amazon|ps5|digital": {
    "precio": 11399.0,
@@ -40,7 +42,7 @@
    "precio": 12495.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2026-12-31 11:21"
+   "visto": "2026-12-31 11:36"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
@@ -58,13 +60,13 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2026-12-31 11:21"
+   "visto": "2026-12-31 11:36"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2026-12-31 11:21"
+   "visto": "2026-12-31 11:36"
   }
  },
  "cupones_cosechados": {
@@ -249,8 +251,6 @@
   }
  },
  "diag_amazon": [
-  "12-31 04:24 busqueda 200 de 2288 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
-  "12-31 04:25 busqueda 200 de 2313 bytes, reintento ok; busqueda ok; busqueda ok",
   "12-31 04:39 busqueda ok",
   "12-31 04:39 busqueda ok; busqueda ok; busqueda ok",
   "12-31 04:53 busqueda 503 de 1669 bytes, reintento ok",
@@ -308,7 +308,9 @@
   "12-31 11:07 busqueda ok",
   "12-31 11:08 busqueda ok; busqueda ok; busqueda ok; ficha B084CJ96GT ok; ficha B07X1L86TL ok; ficha B00V5Q1N1I ok",
   "12-31 11:21 busqueda ok",
-  "12-31 11:22 busqueda ok; busqueda ok; busqueda ok"
+  "12-31 11:22 busqueda ok; busqueda ok; busqueda ok",
+  "12-31 11:36 busqueda ok",
+  "12-31 11:37 busqueda 200 de 2313 bytes, reintento 200 de 2313 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1652,7 +1654,7 @@
    false,
    "microsd-64",
    1347.02,
-   1798736868
+   1798738591
   ],
   "B07P3D6Y5B": [
    697.32,
@@ -1660,7 +1662,7 @@
    true,
    "microsd-64",
    697.32,
-   1798736015
+   1798738591
   ],
   "B07X1L86TL": [
    1887.08,
@@ -1668,7 +1670,7 @@
    false,
    "microsd-64",
    1887.08,
-   1798736868
+   1798738591
   ],
   "B084CJ96GT": [
    1209.84,
@@ -1676,7 +1678,7 @@
    true,
    "microsd-64",
    1209.84,
-   1798736868
+   1798738591
   ],
   "B08PVY6K5T": [
    2410.5,
@@ -1684,7 +1686,7 @@
    false,
    "microsd-64",
    2410.5,
-   1798714430
+   1798738591
   ],
   "B09SYJ9NNX": [
    6999.0,
@@ -1740,7 +1742,7 @@
    false,
    "microsd-64",
    669.0,
-   1798736015
+   1798738591
   ],
   "B0G4NPJB3K": [
    14909.91,
@@ -1864,7 +1866,7 @@
    true,
    "microsd-64",
    685.09,
-   1798735143
+   1798738591
   ],
   "B0HMJ1GTV2": [
    720.77,
@@ -1872,7 +1874,7 @@
    true,
    "microsd-64",
    720.77,
-   1798736015
+   1798738591
   ]
  },
  "vistos": {
