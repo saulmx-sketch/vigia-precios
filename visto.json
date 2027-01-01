@@ -17,22 +17,20 @@
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
- "caida_desde": {
-  "Amazon (microsd-64)": "2027-01-01T17:50+00:00"
- },
+ "caida_desde": {},
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|microsd-64|he-64": {
    "precio": 815.86,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2027-01-01 11:36"
+   "visto": "2027-01-01 12:06"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 801.56,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2027-01-01 11:36"
+   "visto": "2027-01-01 12:06"
   },
   "Amazon|ps5|digital": {
    "precio": 11399.0,
@@ -44,7 +42,7 @@
    "precio": 12495.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2027-01-01 11:50"
+   "visto": "2027-01-01 12:06"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
@@ -62,13 +60,13 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2027-01-01 11:50"
+   "visto": "2027-01-01 12:06"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2027-01-01 11:50"
+   "visto": "2027-01-01 12:06"
   }
  },
  "cupones_cosechados": {
@@ -253,8 +251,6 @@
   }
  },
  "diag_amazon": [
-  "01-01 04:58 busqueda 200 de 2283 bytes, reintento ok",
-  "01-01 04:58 busqueda ok; busqueda ok; busqueda ok",
   "01-01 05:12 busqueda ok",
   "01-01 05:13 busqueda 200 de 2305 bytes, reintento 200 de 2304 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok",
   "01-01 05:27 busqueda ok",
@@ -312,12 +308,14 @@
   "01-01 11:36 busqueda ok",
   "01-01 11:36 busqueda ok; busqueda ok; busqueda ok",
   "01-01 11:51 busqueda 503 de 1669 bytes, reintento ok",
-  "01-01 11:52 busqueda 503 de 1669 bytes, reintento ok; busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I 503 de 322 bytes"
+  "01-01 11:52 busqueda 503 de 1669 bytes, reintento ok; busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I 503 de 322 bytes",
+  "01-01 12:06 busqueda ok",
+  "01-01 12:07 busqueda 200 de 2313 bytes, reintento 200 de 2313 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
   "Amazon": 0,
-  "Amazon (microsd-64)": 1,
+  "Amazon (microsd-64)": 0,
   "Amazon (ps5)": 0,
   "Chedraui": 0,
   "Costco": 0,
@@ -1648,9 +1646,7 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {
-  "Amazon (microsd-64)": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B00V5Q1N1I"
- },
+ "ultimo_error": {},
  "vendedor_amazon": {
   "B00V5Q1N1I": [
    1349.14,
@@ -1658,7 +1654,7 @@
    false,
    "microsd-64",
    1349.14,
-   1798821507
+   1798826765
   ],
   "B07P3D6Y5B": [
    697.32,
@@ -1666,7 +1662,7 @@
    true,
    "microsd-64",
    697.32,
-   1798823256
+   1798826765
   ],
   "B07X1L86TL": [
    1896.27,
@@ -1674,7 +1670,7 @@
    false,
    "microsd-64",
    1896.27,
-   1798824153
+   1798826765
   ],
   "B084CJ96GT": [
    1209.84,
@@ -1682,7 +1678,7 @@
    true,
    "microsd-64",
    1209.84,
-   1798824153
+   1798826765
   ],
   "B08PVY6K5T": [
    2410.5,
@@ -1690,7 +1686,7 @@
    false,
    "microsd-64",
    2410.5,
-   1798801953
+   1798826765
   ],
   "B09SYJ9NNX": [
    6999.0,
@@ -1746,7 +1742,7 @@
    false,
    "microsd-64",
    669.0,
-   1798823256
+   1798826765
   ],
   "B0G4NPJB3K": [
    14909.91,
@@ -1870,7 +1866,7 @@
    true,
    "microsd-64",
    685.09,
-   1798824153
+   1798826765
   ],
   "B0HMJ1GTV2": [
    720.77,
@@ -1878,7 +1874,7 @@
    true,
    "microsd-64",
    720.77,
-   1798823256
+   1798826765
   ]
  },
  "vistos": {
