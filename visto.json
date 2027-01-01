@@ -17,7 +17,9 @@
  "avisado": {},
  "avisado_nivel": {},
  "caida_avisada": [],
- "caida_desde": {},
+ "caida_desde": {
+  "Amazon (microsd-64)": "2027-01-01T17:50+00:00"
+ },
  "ciego_avisado": false,
  "conocidos": {
   "Amazon|microsd-64|he-64": {
@@ -42,7 +44,7 @@
    "precio": 12495.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2027-01-01 11:36"
+   "visto": "2027-01-01 11:50"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
@@ -60,13 +62,13 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2027-01-01 11:36"
+   "visto": "2027-01-01 11:50"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2027-01-01 11:36"
+   "visto": "2027-01-01 11:50"
   }
  },
  "cupones_cosechados": {
@@ -251,8 +253,6 @@
   }
  },
  "diag_amazon": [
-  "01-01 04:44 busqueda 503 de 1669 bytes, reintento ok",
-  "01-01 04:44 busqueda ok; busqueda ok; busqueda ok",
   "01-01 04:58 busqueda 200 de 2283 bytes, reintento ok",
   "01-01 04:58 busqueda ok; busqueda ok; busqueda ok",
   "01-01 05:12 busqueda ok",
@@ -310,12 +310,14 @@
   "01-01 11:22 busqueda 200 de 2290 bytes, reintento ok",
   "01-01 11:22 busqueda ok; busqueda ok; busqueda ok; ficha B0HKPPTV1X ok; ficha B084CJ96GT ok; ficha B07X1L86TL ok",
   "01-01 11:36 busqueda ok",
-  "01-01 11:36 busqueda ok; busqueda ok; busqueda ok"
+  "01-01 11:36 busqueda ok; busqueda ok; busqueda ok",
+  "01-01 11:51 busqueda 503 de 1669 bytes, reintento ok",
+  "01-01 11:52 busqueda 503 de 1669 bytes, reintento ok; busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I 503 de 322 bytes"
  ],
  "fallos": 0,
  "fallos_fuente": {
   "Amazon": 0,
-  "Amazon (microsd-64)": 0,
+  "Amazon (microsd-64)": 1,
   "Amazon (ps5)": 0,
   "Chedraui": 0,
   "Costco": 0,
@@ -1646,7 +1648,9 @@
   }
  },
  "sembrado": true,
- "ultimo_error": {},
+ "ultimo_error": {
+  "Amazon (microsd-64)": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B00V5Q1N1I"
+ },
  "vendedor_amazon": {
   "B00V5Q1N1I": [
    1349.14,
