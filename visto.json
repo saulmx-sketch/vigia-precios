@@ -11,10 +11,6 @@
   "Gameplanet|ps5|digital": {
    "desde": "desde 2026-12-31 10:39",
    "precio": 14999.99
-  },
-  "Liverpool|ps5|digital": {
-   "desde": "desde 2027-01-01 19:16",
-   "precio": 13799.0
   }
  },
  "ausente": {},
@@ -28,13 +24,13 @@
    "precio": 815.86,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2027-01-02 04:47"
+   "visto": "2027-01-02 05:01"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 802.96,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2027-01-02 04:47"
+   "visto": "2027-01-02 05:01"
   },
   "Amazon|ps5|digital": {
    "precio": 11399.0,
@@ -46,7 +42,7 @@
    "precio": 12495.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2027-01-02 04:47"
+   "visto": "2027-01-02 05:01"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
@@ -64,13 +60,13 @@
    "precio": 13799.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.liverpool.com.mx/tienda/pdp/p/1186785807?skuId=1186785807",
-   "visto": "2027-01-01 19:16"
+   "visto": "2027-01-02 05:01"
   },
   "Soriana|ps5|digital": {
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2027-01-02 04:47"
+   "visto": "2027-01-02 05:01"
   }
  },
  "cupones_cosechados": {
@@ -255,8 +251,6 @@
   }
  },
  "diag_amazon": [
-  "01-01 21:40 busqueda ok",
-  "01-01 21:40 busqueda ok; busqueda ok; busqueda ok; ficha B0HMJ1GTV2 ok",
   "01-01 21:54 busqueda ok",
   "01-01 21:54 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B07X1L86TL ok",
   "01-01 22:08 busqueda ok",
@@ -314,7 +308,9 @@
   "01-02 04:33 busqueda 200 de 2283 bytes, reintento ok",
   "01-02 04:34 busqueda ok; busqueda ok; busqueda ok",
   "01-02 04:47 busqueda ok",
-  "01-02 04:47 busqueda ok; busqueda ok; busqueda ok"
+  "01-02 04:47 busqueda ok; busqueda ok; busqueda ok",
+  "01-02 05:01 busqueda ok",
+  "01-02 05:02 busqueda ok; busqueda ok; busqueda ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -673,7 +669,7 @@
  "promos_bancos": {
   "tiendas": {
    "Amazon": {
-    "error": "https://www.amazon.com.mx/msi?ref_=footer_pay_ins respondio 503 de 1669 bytes",
+    "error": "",
     "filas": [
      {
       "banco": "tarjetas participantes",
@@ -738,7 +734,7 @@
       "vigente": null
      }
     ],
-    "leido": "2027-01-01 22:51"
+    "leido": "2027-01-02 05:01"
    },
    "BBVA": {
     "error": "",
@@ -1544,7 +1540,7 @@
       "vigente": false
      }
     ],
-    "leido": "2027-01-01 22:51"
+    "leido": "2027-01-02 05:01"
    },
    "Liverpool": {
     "error": "",
@@ -1564,7 +1560,7 @@
       "vigente": true
      }
     ],
-    "leido": "2027-01-01 22:51"
+    "leido": "2027-01-02 05:01"
    },
    "Samsung": {
     "error": "",
