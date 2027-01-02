@@ -48,7 +48,7 @@
    "precio": 12495.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2027-01-01 22:51"
+   "visto": "2027-01-01 23:06"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
@@ -72,7 +72,7 @@
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2027-01-01 22:51"
+   "visto": "2027-01-01 23:06"
   }
  },
  "cupones_cosechados": {
@@ -257,8 +257,6 @@
   }
  },
  "diag_amazon": [
-  "01-01 15:55 busqueda ok",
-  "01-01 15:55 busqueda ok; busqueda ok; busqueda ok",
   "01-01 16:10 busqueda 503 de 1669 bytes, reintento ok",
   "01-01 16:10 busqueda 503 de 1669 bytes, reintento ok; busqueda ok; busqueda ok; ficha B0HKPPTV1X ok",
   "01-01 16:25 busqueda 200 de 2290 bytes, reintento ok",
@@ -316,12 +314,14 @@
   "01-01 22:36 busqueda ok",
   "01-01 22:37 busqueda ok; busqueda ok; busqueda ok",
   "01-01 22:51 busqueda 503 de 1669 bytes, reintento ok",
-  "01-01 22:52 busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B 503 de 322 bytes"
+  "01-01 22:52 busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B 503 de 322 bytes",
+  "01-01 23:06 busqueda 503 de 1669 bytes, reintento ok",
+  "01-01 23:07 busqueda ok; busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I 503 de 322 bytes"
  ],
  "fallos": 0,
  "fallos_fuente": {
   "Amazon": 0,
-  "Amazon (microsd-64)": 1,
+  "Amazon (microsd-64)": 2,
   "Amazon (ps5)": 0,
   "Chedraui": 0,
   "Costco": 0,
@@ -1653,7 +1653,7 @@
  },
  "sembrado": true,
  "ultimo_error": {
-  "Amazon (microsd-64)": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B07P3D6Y5B"
+  "Amazon (microsd-64)": "Amazon respondio 503 de 1669 bytes en la busqueda y 503 de 322 bytes en la ficha B00V5Q1N1I"
  },
  "vendedor_amazon": {
   "B00V5Q1N1I": [
