@@ -28,13 +28,13 @@
    "precio": 815.86,
    "producto": "SanDisk alta resistencia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B07P3D6Y5B?th=1&psc=1",
-   "visto": "2027-01-02 03:47"
+   "visto": "2027-01-02 04:02"
   },
   "Amazon|microsd-64|vig-64": {
    "precio": 802.96,
    "producto": "SanDisk videovigilancia 64 GB",
    "url": "https://www.amazon.com.mx/dp/B0HKPPTV1X?th=1&psc=1",
-   "visto": "2027-01-02 03:47"
+   "visto": "2027-01-02 04:02"
   },
   "Amazon|ps5|digital": {
    "precio": 11399.0,
@@ -46,7 +46,7 @@
    "precio": 12495.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p",
-   "visto": "2027-01-02 03:47"
+   "visto": "2027-01-02 04:02"
   },
   "Cyberpuerta|ps5|digital": {
    "precio": 14929.0,
@@ -70,7 +70,7 @@
    "precio": 12490.0,
    "producto": "PS5 Digital (sin lector)",
    "url": "https://www.soriana.com/consola-playstation-5-digital-slim-astro-bot-y-gran-turismo-7-825gb/11912222.html",
-   "visto": "2027-01-02 03:47"
+   "visto": "2027-01-02 04:02"
   }
  },
  "cupones_cosechados": {
@@ -255,8 +255,6 @@
   }
  },
  "diag_amazon": [
-  "01-01 20:44 busqueda ok",
-  "01-01 20:44 busqueda ok; busqueda ok; busqueda ok; ficha B0FVPMBYDJ ok; ficha B07X1L86TL ok",
   "01-01 20:58 busqueda ok",
   "01-01 20:58 busqueda ok; busqueda ok; busqueda ok; ficha B0HKPPTV1X ok; ficha B084CJ96GT ok",
   "01-01 21:12 busqueda ok",
@@ -314,7 +312,9 @@
   "01-02 03:32 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
   "01-02 03:33 busqueda 200 de 2312 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok",
   "01-02 03:48 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B09SYJ9NNX ok; ficha B09SYJNFGQ ok; ficha B0D9WTKV1B ok; ficha B0F6968Y5G ok; ficha B0FTNL3B9F ok; ficha B0FTP523RH ok; ficha B0G4NPJB3K ok; ficha B0G756CBJ1 ok; ficha B0G75WQKTT ok; ficha B0G76569Q9 ok; ficha B0G76PM4FZ ok; ficha B0G76R6X1Z ok; ficha B0G76YF472 ok; ficha B0G86XR6F3 ok; ficha B0GH2GJD6J ok; ficha B0HFP4SF5S ok",
-  "01-02 03:49 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok"
+  "01-02 03:49 busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok",
+  "01-02 04:03 busqueda 503 de 1669 bytes, reintento ok",
+  "01-02 04:04 busqueda ok; busqueda 503 de 1669 bytes, reintento 503 de 1669 bytes; ficha B00V5Q1N1I ok; ficha B07P3D6Y5B ok; ficha B07X1L86TL ok; ficha B084CJ96GT ok; ficha B08PVY6K5T ok; ficha B0FVPMBYDJ ok; ficha B0HKPPTV1X ok; ficha B0HMJ1GTV2 ok"
  ],
  "fallos": 0,
  "fallos_fuente": {
@@ -1658,7 +1658,7 @@
    false,
    "microsd-64",
    1356.03,
-   1798883292
+   1798884203
   ],
   "B07P3D6Y5B": [
    697.32,
@@ -1666,7 +1666,7 @@
    true,
    "microsd-64",
    697.32,
-   1798883292
+   1798884203
   ],
   "B07X1L86TL": [
    1893.41,
@@ -1674,7 +1674,7 @@
    false,
    "microsd-64",
    1893.41,
-   1798883292
+   1798884203
   ],
   "B084CJ96GT": [
    1209.84,
@@ -1682,7 +1682,7 @@
    true,
    "microsd-64",
    1209.84,
-   1798883292
+   1798884203
   ],
   "B08PVY6K5T": [
    2410.5,
@@ -1690,7 +1690,7 @@
    false,
    "microsd-64",
    2410.5,
-   1798883292
+   1798884203
   ],
   "B09SYJ9NNX": [
    6999.0,
@@ -1746,7 +1746,7 @@
    false,
    "microsd-64",
    669.0,
-   1798883292
+   1798884203
   ],
   "B0G4NPJB3K": [
    14909.91,
@@ -1870,7 +1870,7 @@
    true,
    "microsd-64",
    686.29,
-   1798883292
+   1798884203
   ],
   "B0HMJ1GTV2": [
    720.77,
@@ -1878,7 +1878,7 @@
    true,
    "microsd-64",
    720.77,
-   1798883292
+   1798884203
   ]
  },
  "vistos": {
